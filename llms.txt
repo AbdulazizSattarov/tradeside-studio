@@ -29,3 +29,11 @@ Contact: zack@tradesidestudio.com (Zack Sattarov, designer and developer). Repli
 ## Key pages
 
 - [Home](https://tradesidestudio.com/): services, concept sites, pricing, FAQ and the free mock-up form.
+- [Roofing websites](https://tradesidestudio.com/roofing-websites/): instant roof estimate, storm and insurance page, reviews, service-area pages.
+- [Plumbing websites](https://tradesidestudio.com/plumbing-websites/): emergency tap-to-call, upfront price list, online booking.
+- [HVAC websites](https://tradesidestudio.com/hvac-websites/): repair-or-replace helper, same-day booking, maintenance plan sign-up.
+- [About](https://tradesidestudio.com/about/): who runs Tradeside Studio and how it works.
+- [Blog](https://tradesidestudio.com/blog/): guides for trade business owners.
+  - [How much does a contractor website cost?](https://tradesidestudio.com/blog/how-much-does-a-contractor-website-cost/)
+  - [Roofing website checklist](https://tradesidestudio.com/blog/roofing-website-checklist/)
+  - [Should contractors show prices online?](https://tradesidestudio.com/blog/should-contractors-show-prices-online/)
