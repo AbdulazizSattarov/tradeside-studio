@@ -1,0 +1,31 @@
+# Tradeside Studio
+
+> Tradeside Studio is a small web design studio that builds websites for roofers, plumbers and HVAC companies in the United States. The sites answer "how much?" with an instant price estimate, let homeowners book online, and send every lead straight to the owner's phone. Fixed one-time price, and the client owns the site.
+
+Website: https://tradesidestudio.com/
+Contact: zack@tradesidestudio.com (Zack Sattarov, designer and developer). Replies within one business day, US time.
+
+## What Tradeside Studio does
+
+- Designs and builds mobile-first websites for home service contractors: roofing, plumbing and HVAC.
+- Adds tools that turn visitors into jobs: instant quote calculator, online booking, tap-to-call, lead forms sent to the owner's phone, Google reviews section, before/after gallery, service-area pages.
+- Writes all the website copy from a short call and the client's current site.
+- Moves the client's domain and keeps their Google listing pointing to the right place.
+- Offers a free homepage mock-up in 48 hours before any payment. Sites go live in about 7 days.
+
+## Pricing (USD)
+
+- Starter: $600 one-time. Up to 5 pages, mobile-first design, tap-to-call and lead form, Google reviews section, basic local SEO setup.
+- Growth: $1,200 one-time. Everything in Starter plus up to 10 pages, instant quote calculator, online booking, service-area pages, before/after gallery.
+- Care (optional): $79 per month. Hosting and SSL, small edits each month, backups and updates, monthly lead report. Cancel any time.
+- Payment: 50% to start, 50% at launch. The mock-up is free.
+
+## How it differs
+
+- One-time payment instead of a monthly website rental.
+- The client owns the domain, the files and every account.
+- The client talks directly to the person doing the work.
+
+## Key pages
+
+- [Home](https://tradesidestudio.com/): services, concept sites, pricing, FAQ and the free mock-up form.
