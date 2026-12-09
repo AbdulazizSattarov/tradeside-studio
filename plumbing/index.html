@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Clearflow Plumbing Austin</title>
+<meta name="description" content="Austin plumbers with upfront prices. Book online in 30 seconds, 24/7 emergency service.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: quick, friendly, no-nonsense; the plumber who shows up on time
+   IDEA: the service truck and its printed price card — you know the cost before the door opens
+   PICTURE: bright yellow-and-navy service van parked in front of an Austin bungalow, water drop logo on the side
+   COLOUR and TYPE: navy #0d2c54 dominant, signal yellow #ffc83d accent, white support; Barlow Condensed + Barlow
+   LAYOUT: emergency strip, navy hero with van, price card with search, slot booking, FAQ, footer */
+:root{color-scheme:light;--navy:#0d2c54;--navy2:#143a6b;--yel:#ffc83d;--ink:#10213a;--mute:#556274;--bg:#ffffff;--soft:#eef3f9;--line:#d6e0ec}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed",Barlow,sans-serif;font-weight:700;line-height:1.02;margin:0 0 .35em;text-wrap:balance}
+h1{font-size:clamp(40px,6vw,64px)}h2{font-size:clamp(32px,4vw,46px)}h3{font-size:22px}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:999px;background:var(--yel);color:var(--navy);font-weight:700;text-decoration:none;border:0;font:700 17px Barlow;cursor:pointer}
+.btn:hover{filter:brightness(1.05)}.btn.alt{background:transparent;color:#fff;border:2px solid #ffffff88}
+:focus-visible{outline:3px solid #ff8a00;outline-offset:2px}
+.alert{background:var(--yel);color:var(--navy);font-weight:700;text-align:center;padding:9px 16px;font-size:15px}
+nav{background:var(--navy);color:#fff}
+nav .wrap{display:flex;align-items:center;gap:20px;padding:14px max(5vw,16px);flex-wrap:wrap}
+.logo{display:flex;gap:10px;align-items:center;font:700 26px "Barlow Condensed";color:#fff;text-decoration:none}
+nav .links{display:flex;gap:22px;margin-left:auto}nav .links a{color:#fff;text-decoration:none;opacity:.85}
+.phone{white-space:nowrap;font-weight:700}
+.hero{background:var(--navy);color:#fff;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(20px,4vw,48px);align-items:center;padding-bottom:0}
+.lead{font-size:19px;color:#c8d6ea;max-width:32em}
+.facts{display:flex;gap:28px;flex-wrap:wrap;margin:22px 0 28px}
+.facts b{display:block;font:700 34px "Barlow Condensed";color:var(--yel)}
+.facts span{font-size:14px;color:#c8d6ea}
+.cta{display:flex;gap:12px;flex-wrap:wrap;padding-bottom:clamp(32px,5vw,72px)}
+.pic{align-self:end;aspect-ratio:7/5;width:100%}.pic svg{width:100%;height:100%;display:block}
+.soft{background:var(--soft)}
+.prices{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,4vw,56px);align-items:start}
+.search{width:100%;min-height:50px;font:17px Barlow;padding:0 16px;border:2px solid var(--line);border-radius:999px;margin:8px 0 14px;background:#fff}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 1px 0 var(--line)}
+td,th{padding:14px 16px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:var(--navy);color:#fff;font-weight:500;font-size:14px}
+td.n,th.n{text-align:right;white-space:nowrap;font-weight:700}
+td small{display:block;color:var(--mute)}
+.empty{padding:20px;text-align:center;color:var(--mute);background:#fff}
+.book{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.days,.slots{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 18px}
+.pill{min-height:48px;padding:6px 14px;border:2px solid var(--line);border-radius:12px;background:#fff;font:500 16px Barlow;cursor:pointer;color:var(--ink);text-align:center}
+.pill b{display:block;font-size:18px}
+.pill[aria-pressed=true]{border-color:var(--navy);background:var(--navy);color:#fff}
+.pill:disabled{opacity:.4;cursor:not-allowed;text-decoration:line-through}
+.panel{background:#fff;border:1px solid var(--line);border-radius:16px;padding:clamp(18px,3vw,28px)}
+label{display:block;font-weight:700;font-size:15px;margin:12px 0 4px}
+input,select{width:100%;min-height:48px;font:17px Barlow;padding:0 12px;border:2px solid var(--line);border-radius:10px;background:#fff;color:var(--ink)}
+.sum{background:var(--soft);border-radius:12px;padding:14px 16px;margin:16px 0;font-size:16px}
+.ok{display:none;margin-top:14px;padding:14px;background:#e6f6ea;border:1px solid #a4d8b1;border-radius:10px}
+details{border-bottom:1px solid var(--line);padding:16px 0}
+summary{cursor:pointer;font-weight:700;font-size:19px;min-height:32px}
+details p{color:var(--mute);margin:10px 0 0}
+footer{background:var(--navy);color:#c8d6ea;font-size:15px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px}
+@media(max-width:860px){.hero .wrap,.prices,.book{grid-template-columns:minmax(0,1fr)}nav .links{display:none}}
+@media(prefers-reduced-motion:no-preference){.wheel{animation:none}.drip{animation:drip 2.4s ease-in infinite}@keyframes drip{0%{transform:translateY(0);opacity:1}80%{transform:translateY(26px);opacity:1}100%{transform:translateY(30px);opacity:0}}}
+</style>
+</head>
+<body>
+<div class="alert">Burst pipe or no water? 24/7 emergency line: <span class="phone">(512) 555-0192</span> · average arrival 58 minutes</div>
+<nav><div class="wrap">
+  <a class="logo" href="#top"><svg width="28" height="32" viewBox="0 0 28 32"><path d="M14 2C20 11 25 17 25 22a11 11 0 0 1-22 0C3 17 8 11 14 2z" fill="#ffc83d"/><path d="M9 22a5 5 0 0 0 5 5" stroke="#0d2c54" stroke-width="3" fill="none" stroke-linecap="round"/></svg>Clearflow Plumbing</a>
+  <div class="links"><a href="#prices">Prices</a><a href="#book">Book</a><a href="#faq">FAQ</a></div>
+  <span class="phone">(512) 555-0192</span>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap band">
+  <div>
+    <h1>Austin plumbers who tell you the price first.</h1>
+    <p class="lead">Every job has a flat, upfront price — listed right here on this page. No hourly meter, no "trip charge" surprises. Book a 2-hour window online in 30 seconds.</p>
+    <div class="facts"><div><b>$0</b><span>trip fee in Austin</span></div><div><b>2 hr</b><span>arrival windows</span></div><div><b>1 yr</b><span>warranty on every repair</span></div></div>
+    <div class="cta"><a class="btn" href="#book">Book a plumber</a><a class="btn alt" href="#prices">See prices</a></div>
+  </div>
+  <div class="pic" aria-hidden="true">
+    <svg viewBox="0 0 700 500" preserveAspectRatio="xMidYMax slice">
+      <defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#143a6b"/><stop offset="1" stop-color="#2a5a96"/></linearGradient></defs>
+      <rect width="700" height="500" fill="url(#s)"/>
+      <circle cx="560" cy="110" r="54" fill="#ffc83d" opacity=".25"/><circle cx="560" cy="110" r="34" fill="#ffd970"/>
+      <path d="M380 250 520 150l140 100z" fill="#0a2343"/>
+      <rect x="400" y="248" width="240" height="150" fill="#e8eef6"/><rect x="400" y="248" width="240" height="10" fill="#0003"/>
+      <rect x="430" y="284" width="56" height="50" fill="#143a6b"/><rect x="560" y="300" width="50" height="98" fill="#0a2343"/>
+      <path d="M458 284v50M430 309h56" stroke="#e8eef6" stroke-width="4"/>
+      <rect x="0" y="398" width="700" height="102" fill="#0a2343"/><rect x="0" y="420" width="700" height="6" fill="#ffffff22"/>
+      <g transform="translate(40 228)">
+        <ellipse cx="200" cy="200" rx="210" ry="12" fill="#0006"/>
+        <path d="M10 60q0-40 40-40h230q30 0 50 30l60 70q20 4 20 30v40q0 10-10 10H10z" fill="#ffc83d"/>
+        <path d="M290 34q20 4 34 22l40 50H290z" fill="#0d2c54"/>
+        <path d="M296 44l20 4 30 40h-50z" fill="#7fb2ff" opacity=".7"/>
+        <rect x="10" y="150" width="400" height="20" rx="4" fill="#0d2c54"/>
+        <path d="M60 70h200v62H60z" fill="#fff" opacity=".95" rx="6"/>
+        <path d="M95 82c9 13 15 22 15 30a15 15 0 0 1-30 0c0-8 6-17 15-30z" fill="#0d2c54"/>
+        <text x="122" y="108" font-family="Barlow Condensed" font-weight="700" font-size="30" fill="#0d2c54">CLEARFLOW</text>
+        <text x="124" y="126" font-family="Barlow" font-size="13" fill="#0d2c54">PLUMBING · AUSTIN</text>
+        <rect x="380" y="128" width="26" height="14" rx="3" fill="#fff"/>
+        <g class="wheel"><circle cx="90" cy="172" r="30" fill="#14181f"/><circle cx="90" cy="172" r="12" fill="#c5ccd6"/></g>
+        <g class="wheel"><circle cx="330" cy="172" r="30" fill="#14181f"/><circle cx="330" cy="172" r="12" fill="#c5ccd6"/></g>
+        <path d="M30 20h200" stroke="#0d2c54" stroke-width="8" stroke-linecap="round"/><path d="M50 8v12M200 8v12" stroke="#0d2c54" stroke-width="6"/>
+      </g>
+      <g transform="translate(150 60)"><path class="drip" d="M0 0c6 9 10 14 10 18a10 10 0 0 1-20 0c0-4 4-9 10-18z" fill="#7fb2ff"/></g>
+    </svg>
+  </div>
+</div></header>
+
+<section class="band soft" id="prices"><div class="wrap prices">
+  <div>
+    <h2>Our price card</h2>
+    <p style="color:var(--mute)">Flat prices for the jobs Austin homes need most. Parts and labor included. If it turns out bigger than expected, you approve the new price before we start.</p>
+    <p style="color:var(--mute);font-size:15px">Don't see your job? Book a $79 diagnostic visit — it's credited to the repair.</p>
+  </div>
+  <div>
+    <label for="q">Search jobs</label>
+    <input class="search" id="q" type="search" placeholder="e.g. water heater, toilet, leak">
+    <table><thead><tr><th>Job</th><th class="n">Flat price</th></tr></thead><tbody id="tb"></tbody></table>
+  </div>
+</div></section>
+
+<section class="band" id="book"><div class="wrap book">
+  <div>
+    <h2>Pick your arrival window</h2>
+    <p style="color:var(--mute)">Choose a day and a 2-hour window. We text you when the plumber is 20 minutes away.</p>
+    <div class="days" id="days" role="group" aria-label="Day"></div>
+    <div class="slots" id="slots" role="group" aria-label="Arrival window"></div>
+  </div>
+  <form class="panel" id="f">
+    <label for="job">What do you need?</label><select id="job"></select>
+    <label for="nm">Your name</label><input id="nm" required autocomplete="name">
+    <label for="ph">Mobile number</label><input id="ph" type="tel" required autocomplete="tel">
+    <label for="zp">ZIP code</label><input id="zp" inputmode="numeric" maxlength="5" required placeholder="787xx">
+    <div class="sum" id="sum">Pick a day and window on the left.</div>
+    <button class="btn" type="submit" style="width:100%">Confirm booking</button>
+    <div class="ok" id="ok" role="status"></div>
+  </form>
+</div></section>
+
+<section class="band soft" id="faq"><div class="wrap" style="max-width:860px">
+  <h2>Questions people ask</h2>
+  <div id="fq"></div>
+</div></section>
+
+<footer class="band" style="padding-block:32px"><div class="wrap">
+  <div><strong style="color:#fff">Clearflow Plumbing</strong><br>Austin, TX · (512) 555-0192<br>Office Mon–Fri 7am–7pm · Emergencies 24/7</div>
+  <div>Concept website — fictional business, built as a design portfolio sample.</div>
+</div></footer>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const jobs=[["Unclog kitchen or bath drain","Includes camera check if needed",189],["Main sewer line clearing","From accessible cleanout",349],["Toilet repair","Flapper, fill valve or wax ring",165],["Toilet replacement","Standard toilet, haul-away included",495],["Faucet replacement","You supply or we supply",225],["Garbage disposal install","1/2 HP unit included",385],["Tank water heater replacement","40–50 gal gas or electric",1650],["Tankless water heater install","Unit, venting, permit",3900],["Water heater flush","Extends heater life",129],["Slab leak detection","Electronic + thermal",395],["Burst pipe repair","Up to 3 ft of PEX",425],["Water softener install","Unit included, 48k grain",1450],["Hose bib replacement","Frost-free",210],["Gas line leak test","Whole house",175]];
+const money=n=>'$'+n.toLocaleString('en-US');
+const tb=$('#tb');
+const render=q=>{const f=jobs.filter(j=>(j[0]+' '+j[1]).toLowerCase().includes(q.toLowerCase()));tb.innerHTML=f.length?f.map(([t,d,p])=>`<tr><td>${t}<small>${d}</small></td><td class="n">${money(p)}</td></tr>`).join(''):`<tr><td colspan="2" class="empty">No match — book a $79 diagnostic and we'll price it on site.</td></tr>`};
+$('#q').addEventListener('input',e=>render(e.target.value));render('');
+$('#job').innerHTML=jobs.map(([t,,p],i)=>`<option value="${i}">${t} — ${money(p)}</option>`).join('')+'<option value="d">Something else — $79 diagnostic</option>';
+const days=$('#days'),slots=$('#slots'),win=["8–10am","10am–12pm","12–2pm","2–4pm","4–6pm"];
+let selD=null,selS=null;const today=new Date();
+const dlist=[...Array(6)].map((_,i)=>{const d=new Date(today);d.setDate(d.getDate()+i);return d});
+days.innerHTML=dlist.map((d,i)=>`<button type="button" class="pill" data-i="${i}" aria-pressed="false">${i===0?'Today':i===1?'Tomorrow':d.toLocaleDateString('en-US',{weekday:'short'})}<b>${d.toLocaleDateString('en-US',{month:'short',day:'numeric'})}</b></button>`).join('');
+const full=(d,s)=>(d*7+s*3)%5===0;
+function drawSlots(){slots.innerHTML=win.map((w,s)=>{const past=selD===0&&today.getHours()>=8+s*2;const dis=selD===null||past||full(selD,s);return `<button type="button" class="pill" data-s="${s}" aria-pressed="${selS===s}" ${dis?'disabled':''}>${w}</button>`}).join('');summ()}
+function summ(){$('#sum').textContent=selD===null||selS===null?'Pick a day and window on the left.':`Arrival: ${dlist[selD].toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'})}, ${win[selS]}. You pay only after the job is done.`}
+days.addEventListener('click',e=>{const b=e.target.closest('.pill');if(!b)return;selD=+b.dataset.i;selS=null;days.querySelectorAll('.pill').forEach(x=>x.setAttribute('aria-pressed',x===b));drawSlots()});
+slots.addEventListener('click',e=>{const b=e.target.closest('.pill');if(!b||b.disabled)return;selS=+b.dataset.s;drawSlots()});
+drawSlots();
+$('#f').addEventListener('submit',e=>{e.preventDefault();const ok=$('#ok');ok.style.display='block';if(selD===null||selS===null){ok.style.background='#fff4d6';ok.textContent='Please choose a day and arrival window first.';return}ok.style.background='';ok.textContent='Booked! In a live site you\'d get a text confirmation right now, and the job lands in the owner\'s dispatch calendar.'});
+const faq=[["Is the price really fixed?","Yes. The price on this page is what you pay for that job. If the plumber finds a different problem, they quote it before touching anything and you can say no."],["Do you charge to come out?","No trip fee anywhere in Austin city limits. Outside the city it's $39, waived if you book a repair."],["Are you licensed?","Every plumber holds a Texas State Board of Plumbing Examiners license and carries ID you can check at the door."],["What does the warranty cover?","Parts and labor on every repair for one year. Water heaters carry the manufacturer warranty plus our 2-year labor warranty."],["Can I pay later?","Card, cash or financing on jobs over $1,000 — payment is due only when you're happy with the work."]];
+$('#fq').innerHTML=faq.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('');
+}
+</script>
+</body>
+</html>
