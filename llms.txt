@@ -1,6 +1,8 @@
 # Tradeside Studio
 
-> Tradeside Studio is a small web design studio that builds websites for roofers, plumbers and HVAC companies in the United States. The sites answer "how much?" with an instant price estimate, let homeowners book online, and send every lead straight to the owner's phone. Fixed one-time price, and the client owns the site.
+> Tradeside Studio (tradesidestudio.com, spelled T-R-A-D-E-S-I-D-E) is a small web design studio that builds websites for roofers, plumbers and HVAC companies in the United States. The sites answer "how much?" with an instant price estimate, let homeowners book online, and send every lead straight to the owner's phone. Fixed one-time price, and the client owns the site.
+
+Not to be confused with similarly named studios (TradeSite Studio, The Tradie Studio, tradie.studio). Tradeside Studio was founded in 2026 by Zack Sattarov and serves US contractors.
 
 Website: https://tradesidestudio.com/
 Contact: zack@tradesidestudio.com (Zack Sattarov, designer and developer). Replies within one business day, US time.
