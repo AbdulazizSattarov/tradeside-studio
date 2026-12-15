@@ -210,11 +210,11 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<meta name="theme-color" content="#0E1512">
+<meta name="theme-color" content="#0B0B0B">
 <style>
-/* Tradeside Studio — brand v2 "Level". Ink #0E1512, Vial lime #C6F24E, Paper #F4F1EA, Moss #1E2A23, Stone #5B6B60.
+/* Tradeside Studio — brand v2 "Level". Ink #0B0B0B, Vial lime #C6FF00, Paper #F4F1EA, Moss #1E2A23, Stone #5B6B60.
    Type: Bricolage Grotesque (display) + Inter (text). One bright accent, used sparingly. */
-:root{--ink:#0E1512;--ink2:#161F1B;--moss:#1E2A23;--paper:#F4F1EA;--paper2:#EBE7DD;--white:#FFFDF8;--lime:#C6F24E;--lime2:#B4E33A;--stone:#5B6B60;--mute:#5F665F;--line:#DDD8CB;--dline:#ffffff17;--r:20px}
+:root{--ink:#0B0B0B;--ink2:#161F1B;--moss:#1E2A23;--paper:#F4F1EA;--paper2:#EBE7DD;--white:#FFFDF8;--lime:#C6FF00;--lime2:#B2E600;--stone:#5B6B60;--mute:#5F665F;--line:#DDD8CB;--dline:#ffffff17;--r:20px}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
@@ -227,19 +227,18 @@ p{margin:0}
 .wrap{max-width:1200px;margin:0 auto;padding:0 max(4vw,20px)}
 .band{padding:clamp(80px,10vw,140px) 0}
 .kicker{display:inline-flex;align-items:center;gap:10px;font:600 13px/1 Inter;letter-spacing:.14em;text-transform:uppercase;color:var(--stone);margin-bottom:22px}
-.kicker:before{content:"";width:26px;height:14px;border-radius:9px;border:2px solid currentColor;background:radial-gradient(circle at 50% 50%,currentColor 0 3px,transparent 3.5px)}
+.kicker:before{content:"";width:15px;height:15px;background:linear-gradient(currentColor,currentColor) 5px 0/5px 5px no-repeat,linear-gradient(currentColor,currentColor) 0 5px/15px 10px no-repeat;clip-path:polygon(0 33%,33% 33%,33% 0,67% 0,67% 33%,100% 33%,100% 100%,67% 100%,67% 67%,33% 67%,33% 100%,0 100%)}
 .dark .kicker{color:#9DB0A2}
 .lede{color:var(--mute);font-size:clamp(18px,1.6vw,20px);max-width:36em;margin-top:24px}
 .dark .lede{color:#AEB8B0}
 mark{background:linear-gradient(transparent 58%,var(--lime) 58% 92%,transparent 92%);color:inherit;padding:0 .04em}
 .dark mark{background:none;color:var(--lime)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 28px;border-radius:999px;background:var(--ink);color:var(--white);font:600 16px Inter;text-decoration:none;border:0;cursor:pointer;white-space:nowrap;transition:transform .2s,background .2s,box-shadow .2s}
-.btn:hover{transform:translateY(-2px);box-shadow:0 14px 30px -14px #0e1512aa}
-.btn .dot{width:22px;height:12px;border-radius:9px;background:var(--lime);position:relative;transition:background .2s}
-.btn .dot:after{content:"";position:absolute;left:2px;top:2px;width:8px;height:8px;border-radius:50%;background:var(--ink);transition:left .25s}
-.btn:hover .dot:after{left:12px}
-.btn.lime{background:var(--lime);color:var(--ink)}.btn.lime .dot{background:var(--ink)}.btn.lime .dot:after{background:var(--lime)}
-.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px #0e151240}.btn.ghost:hover{box-shadow:inset 0 0 0 1.5px var(--ink)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 14px 30px -14px #0b0b0baa}
+.btn .dot{width:10px;height:10px;background:var(--lime);transition:transform .25s}
+.btn:hover .dot{transform:translateX(4px)}
+.btn.lime{background:var(--lime);color:var(--ink)}.btn.lime .dot{background:var(--ink)}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px #0b0b0b40}.btn.ghost:hover{box-shadow:inset 0 0 0 1.5px var(--ink)}
 .dark .btn.ghost{color:var(--white);box-shadow:inset 0 0 0 1.5px #ffffff40}
 :focus-visible{outline:3px solid var(--lime2);outline-offset:3px}
 
@@ -250,7 +249,7 @@ nav{position:sticky;top:0;z-index:30;background:#F4F1EAe8;backdrop-filter:blur(1
 nav.scrolled{border-color:var(--line)}
 nav .wrap{display:flex;align-items:center;gap:32px;height:76px}
 .logo{display:flex;align-items:center;text-decoration:none}
-.logo img{height:30px;width:auto}
+.logo img{height:28px;width:auto}
 .links{display:flex;gap:30px;margin-left:auto}
 .links a{text-decoration:none;color:#3E4540;font-weight:500;font-size:15px}
 .links a:hover{color:var(--ink)}
@@ -259,8 +258,8 @@ nav .btn{min-height:46px;padding:0 20px;font-size:15px}
 /* hero */
 .hero{padding:clamp(56px,8vw,112px) 0 0;text-align:center}
 .chip{display:inline-flex;align-items:center;gap:10px;padding:8px 16px 8px 10px;border-radius:999px;background:var(--white);border:1px solid var(--line);font-size:14px;font-weight:500;color:#3E4540;margin-bottom:30px}
-.chip i{width:26px;height:14px;border-radius:9px;background:var(--ink);position:relative}
-.chip i:after{content:"";position:absolute;right:3px;top:3px;width:8px;height:8px;border-radius:50%;background:var(--lime)}
+.chip i{width:14px;height:14px;background:var(--lime);box-shadow:inset 0 0 0 3px var(--ink);position:relative}
+
 .hero h1{max-width:12.5em;margin:0 auto}
 .hero .lede{margin:28px auto 0;text-align:center}
 .ctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:36px}
@@ -271,7 +270,7 @@ nav .btn{min-height:46px;padding:0 20px;font-size:15px}
 .show{position:relative;margin-top:clamp(56px,7vw,88px);padding-bottom:clamp(64px,8vw,112px)}
 .show:before{content:"";position:absolute;left:0;right:0;top:22%;bottom:0;background:var(--ink)}
 .stage{position:relative;display:grid;grid-template-columns:1fr 1.35fr 1fr;gap:20px;align-items:end}
-.frame{display:block;text-decoration:none;background:var(--white);border-radius:18px;overflow:hidden;box-shadow:0 40px 80px -30px #0008,0 0 0 1px #0e151214;transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.frame{display:block;text-decoration:none;background:var(--white);border-radius:18px;overflow:hidden;box-shadow:0 40px 80px -30px #0008,0 0 0 1px #0b0b0b14;transition:transform .35s cubic-bezier(.2,.7,.2,1)}
 .frame:hover{transform:translateY(-8px)}
 .frame .bar{display:flex;align-items:center;gap:6px;padding:10px 14px;background:#EFEBE2;font-size:11px;color:#7A7F79}
 .frame .bar i{width:9px;height:9px;border-radius:50%;background:#D5CFC2}
@@ -315,7 +314,7 @@ nav .btn{min-height:46px;padding:0 20px;font-size:15px}
 .feats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--dline);border:1px solid var(--dline);border-radius:24px;overflow:hidden;margin-top:56px}
 .feat{background:var(--ink);padding:34px 30px;transition:background .25s}
 .feat:hover{background:var(--ink2)}
-.feat .ic{width:48px;height:48px;border-radius:14px;background:#C6F24E14;display:grid;place-items:center;margin-bottom:26px}
+.feat .ic{width:48px;height:48px;border-radius:14px;background:#C6FF0014;display:grid;place-items:center;margin-bottom:26px}
 .feat p{color:#AEB8B0;margin-top:10px;font-size:16px}
 
 /* offer */
@@ -344,7 +343,7 @@ table{width:100%;border-collapse:collapse;min-width:700px;font-size:16px}
 th,td{padding:20px 22px;text-align:left;border-top:1px solid var(--dline);vertical-align:top}
 thead th{border-top:0;font:600 13px Inter;letter-spacing:.08em;text-transform:uppercase;color:#9DB0A2}
 td:first-child{color:#AEB8B0;font-weight:500}
-.us{background:#C6F24E12;color:var(--white);font-weight:600}
+.us{background:#C6FF0012;color:var(--white);font-weight:600}
 thead .us{color:var(--lime)}
 .foot{color:#7F8A82;font-size:13px;margin-top:16px}
 
@@ -359,7 +358,7 @@ thead .us{color:var(--lime)}
 .plan li{display:flex;gap:12px}
 .plan li:before{content:"";flex:none;width:20px;height:20px;margin-top:2px;border-radius:50%;background:var(--paper) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M6 10.5l2.6 2.5L14 7.5' fill='none' stroke='%230E1512' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
 .plan .btn{margin-top:auto}
-.plan.best{background:var(--ink);color:var(--white);border-color:var(--ink);box-shadow:0 40px 80px -40px #0e1512cc}
+.plan.best{background:var(--ink);color:var(--white);border-color:var(--ink);box-shadow:0 40px 80px -40px #0b0b0bcc}
 .plan.best .nm{color:var(--lime)}.plan.best p,.plan.best .amt small{color:#AEB8B0}
 .plan.best li:before{background-color:var(--lime)}
 .tag{position:absolute;top:30px;right:28px;background:var(--lime);color:var(--ink);font:700 12px Inter;letter-spacing:.06em;text-transform:uppercase;padding:6px 12px;border-radius:999px}
@@ -387,7 +386,7 @@ form textarea{min-height:110px;resize:vertical}
 form input:focus,form select:focus,form textarea:focus{outline:none;border-color:var(--ink);background:#fff}
 form .btn{width:100%}
 .hp{position:absolute;left:-9999px}
-#msg{display:none;background:#EEF8D6;border:1px solid #C6F24E;border-radius:14px;padding:14px 16px;font-weight:500}
+#msg{display:none;background:#EEF8D6;border:1px solid #C6FF00;border-radius:14px;padding:14px 16px;font-weight:500}
 .note{font-size:13px;color:var(--mute);text-align:center}
 
 footer{background:var(--ink);color:#AEB8B0;border-top:1px solid var(--dline);padding:48px 0 56px;font-size:15px}
@@ -412,7 +411,7 @@ footer .logo img{height:26px}
 <a class="announce" href="#start"><b>Free homepage mock-up in 48 hours</b> · No obligation, no payment details</a>
 
 <nav id="nav"><div class="wrap">
-  <a class="logo" href="#top" aria-label="Tradeside Studio home"><img src="/img/brand/logo-light-bg.svg" alt="Tradeside Studio" width="154" height="36"></a>
+  <a class="logo" href="#top" aria-label="Tradeside Studio home"><img src="/img/brand/logo-light-bg.svg" alt="Tradeside Studio" width="183" height="32"></a>
   <div class="links"><a href="#work">Work</a><a href="#process">How it works</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a href="/blog/">Blog</a><a href="/about/">About</a></div>
   <a class="btn" href="#start">Get a free mock-up <span class="dot"></span></a>
 </div></nav>
@@ -463,9 +462,9 @@ footer .logo img{height:26px}
     <p class="lede">It's rarely about who does better work. It's about who makes it easiest to say yes from a phone, at night, in a hurry.</p>
   </div>
   <div class="plist">
-    <div class="prob rv"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0E1512" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M14.5 9.5c-.5-1-1.4-1.5-2.5-1.5-1.5 0-2.5.8-2.5 2s1 1.7 2.5 2 2.5.8 2.5 2-1 2-2.5 2c-1.1 0-2-.5-2.5-1.5M12 6.5V8M12 16v1.5"/></svg></div><div><h3>No price on the site</h3><p>People want a ballpark before they pick up the phone. No number means they keep scrolling to someone who shows one.</p></div></div>
-    <div class="prob rv"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0E1512" stroke-width="1.8"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg></div><div><h3>Painful on a phone</h3><p>Most homeowners search on their phone. Tiny text, slow pages and a buried phone number lose the job in seconds.</p></div></div>
-    <div class="prob rv"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0E1512" stroke-width="1.8"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/></svg></div><div><h3>Looks outdated</h3><p>A tired site makes good work look small. Homeowners judge your crew by your homepage before they ever meet you.</p></div></div>
+    <div class="prob rv"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0B0B0B" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M14.5 9.5c-.5-1-1.4-1.5-2.5-1.5-1.5 0-2.5.8-2.5 2s1 1.7 2.5 2 2.5.8 2.5 2-1 2-2.5 2c-1.1 0-2-.5-2.5-1.5M12 6.5V8M12 16v1.5"/></svg></div><div><h3>No price on the site</h3><p>People want a ballpark before they pick up the phone. No number means they keep scrolling to someone who shows one.</p></div></div>
+    <div class="prob rv"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0B0B0B" stroke-width="1.8"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg></div><div><h3>Painful on a phone</h3><p>Most homeowners search on their phone. Tiny text, slow pages and a buried phone number lose the job in seconds.</p></div></div>
+    <div class="prob rv"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0B0B0B" stroke-width="1.8"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/></svg></div><div><h3>Looks outdated</h3><p>A tired site makes good work look small. Homeowners judge your crew by your homepage before they ever meet you.</p></div></div>
   </div>
 </div></section>
 
@@ -475,12 +474,12 @@ footer .logo img{height:26px}
     <h2>Built to book jobs, <mark>not just look nice.</mark></h2>
   </div>
   <div class="feats">
-    <div class="feat rv"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C6F24E" stroke-width="1.8"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 11h2M14 11h2M8 15h2M14 15h2M8 19h8"/></svg></div><h3>Instant quote calculator</h3><p>Homeowners get a real price range in under a minute, and you get their details with the job size already filled in.</p></div>
-    <div class="feat rv"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C6F24E" stroke-width="1.8"><path d="M5 3h4l2 5-3 2a11 11 0 0 0 6 6l2-3 5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg></div><h3>Tap-to-call on every screen</h3><p>Your number is one thumb away on every page, so a homeowner with a leak can reach you without hunting for it.</p></div>
-    <div class="feat rv"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C6F24E" stroke-width="1.8"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4M8 14l3 3 5-5"/></svg></div><h3>Online booking</h3><p>Customers pick a time window that suits you. No phone tag, no lost voicemails at 9pm.</p></div>
-    <div class="feat rv"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C6F24E" stroke-width="1.8"><path d="M12 22s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></div><h3>Service-area pages</h3><p>A page for each town you work in, so you show up when someone nearby searches for your trade.</p></div>
-    <div class="feat rv"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C6F24E" stroke-width="1.8"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21l1.4-7L2 9.3l7-.8z"/></svg></div><h3>Your Google reviews up front</h3><p>Your real Google reviews shown where people decide, not hidden on page five.</p></div>
-    <div class="feat rv"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C6F24E" stroke-width="1.8"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M10 18h4M9 8l3 3 3-3"/></svg></div><h3>Leads straight to your phone</h3><p>Every form lands as a text and an email within seconds, with name, address and job details.</p></div>
+    <div class="feat rv"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C6FF00" stroke-width="1.8"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 11h2M14 11h2M8 15h2M14 15h2M8 19h8"/></svg></div><h3>Instant quote calculator</h3><p>Homeowners get a real price range in under a minute, and you get their details with the job size already filled in.</p></div>
+    <div class="feat rv"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C6FF00" stroke-width="1.8"><path d="M5 3h4l2 5-3 2a11 11 0 0 0 6 6l2-3 5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg></div><h3>Tap-to-call on every screen</h3><p>Your number is one thumb away on every page, so a homeowner with a leak can reach you without hunting for it.</p></div>
+    <div class="feat rv"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C6FF00" stroke-width="1.8"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4M8 14l3 3 5-5"/></svg></div><h3>Online booking</h3><p>Customers pick a time window that suits you. No phone tag, no lost voicemails at 9pm.</p></div>
+    <div class="feat rv"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C6FF00" stroke-width="1.8"><path d="M12 22s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></div><h3>Service-area pages</h3><p>A page for each town you work in, so you show up when someone nearby searches for your trade.</p></div>
+    <div class="feat rv"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C6FF00" stroke-width="1.8"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21l1.4-7L2 9.3l7-.8z"/></svg></div><h3>Your Google reviews up front</h3><p>Your real Google reviews shown where people decide, not hidden on page five.</p></div>
+    <div class="feat rv"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C6FF00" stroke-width="1.8"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M10 18h4M9 8l3 3 3-3"/></svg></div><h3>Leads straight to your phone</h3><p>Every form lands as a text and an email within seconds, with name, address and job details.</p></div>
   </div>
 </div></section>
 
@@ -606,7 +605,7 @@ footer .logo img{height:26px}
 </div></section>
 
 <footer><div class="wrap">
-  <a class="logo" href="#top"><img src="/img/brand/logo-dark-bg.svg" alt="Tradeside Studio" width="140" height="32"></a>
+  <a class="logo" href="#top"><img src="/img/brand/logo-dark-bg.svg" alt="Tradeside Studio" width="183" height="32"></a>
   <div class="flinks"><a href="/roofing-websites/">Roofing websites</a><a href="/plumbing-websites/">Plumbing websites</a><a href="/hvac-websites/">HVAC websites</a><a href="/blog/">Blog</a><a href="/about/">About</a></div>
   <span><a href="mailto:zack@tradesidestudio.com">zack@tradesidestudio.com</a> · Replies within one business day (US time)</span>
 </div></footer>
