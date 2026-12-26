@@ -589,7 +589,7 @@ footer .logo img{height:26px}
     <p class="lede">Tell me about your business. I’ll send a design of your new homepage within 48 hours.</p>
     <ul><li>Designed for your trade and your town</li><li>No payment details, no contract</li><li>Reply within one business day (US time)</li></ul>
   </div>
-  <form id="f" class="rv" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+  <form id="f" class="rv" name="contact" method="POST" action="/api/contact" data-netlify="true" netlify-honeypot="bot-field">
     <input type="hidden" name="form-name" value="contact">
     <p class="hp"><label>Don’t fill this out: <input name="bot-field"></label></p>
     <div><label for="name">Your name</label><input id="name" name="name" required autocomplete="name"></div>
@@ -619,7 +619,9 @@ f.addEventListener('submit',async e=>{
   e.preventDefault();
   const b=f.querySelector('button');b.disabled=true;b.textContent='Sending…';
   try{
-    const r=await fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(f)).toString()});
+    const send=url=>fetch(url,{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded',Accept:'application/json'},body:new URLSearchParams(new FormData(f)).toString()});
+    let r=await send('/api/contact');
+    if(r.status===404)r=await send('/'); // Netlify copy of the site has no /api/contact
     if(!r.ok)throw 0;
     msg.textContent='Thanks! Your request is in. Expect your free mock-up within 48 hours.';
     f.querySelectorAll('input:not([type=hidden]),select,textarea').forEach(x=>x.disabled=true);

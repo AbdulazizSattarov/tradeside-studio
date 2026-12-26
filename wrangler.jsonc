@@ -1,0 +1,21 @@
+{
+  "$schema": "https://unpkg.com/wrangler/config-schema.json",
+  "name": "tradeside-studio",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "assets": {
+    "directory": ".",
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    "run_worker_first": ["/api/*"]
+  },
+  "d1_databases": [
+    { "binding": "DB", "database_name": "tradeside-leads", "database_id": "b65b45af-eeb0-42c3-a8cb-bd279b2201aa", "migrations_dir": "worker/migrations" }
+  ],
+  "send_email": [{ "name": "EMAIL", "destination_address": "zack@tradesidestudio.com" }],
+  "ratelimits": [
+    { "name": "FORM_LIMIT", "namespace_id": "1001", "simple": { "limit": 5, "period": 60 } }
+  ],
+  "observability": { "logs": { "enabled": true } }
+}
