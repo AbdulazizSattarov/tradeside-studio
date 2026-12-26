@@ -174,7 +174,7 @@ footer{background:var(--navy);color:#a9b9d4;padding:4rem 0 3rem;font-size:.95rem
 
 <header class="hero" id="top"><div class="in">
   <div class="say">
-    <h1><span class="pb" id="pb">A running toilet costs</span><span class="price" id="price" aria-hidden="true"></span><span id="psr" style="position:absolute;width:1px;height:1px;overflow:hidden">$165</span></h1>
+    <h1><span class="pb" id="pb">A burst pipe costs</span><span class="price" id="price" aria-hidden="true"></span><span id="psr" style="position:absolute;width:1px;height:1px;overflow:hidden">$165</span></h1>
     <div class="pick" id="pick" role="group" aria-label="What is wrong?"></div>
     <p class="sub">Parts, labor and tax. That's the whole bill, and you know it before you call. Clearflow is Austin's flat-price plumber.</p>
     <div class="go"><a class="btn" href="#book" id="heroBook">Book it for today</a><a href="#prices">See all 14 prices</a></div>
@@ -249,12 +249,12 @@ footer{background:var(--navy);color:#a9b9d4;padding:4rem 0 3rem;font-size:.95rem
 {
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const U=(id,w=1200)=>`https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&q=72`,money=n=>'$'+n.toLocaleString('en-US');
-const jobs=[["Unclog kitchen or bath drain","Camera check included if needed",189,"Drains"],["Main sewer line clearing","From an accessible cleanout",349,"Drains"],["Toilet repair","Flapper, fill valve or wax ring",165,"Fixtures"],["Toilet replacement","Standard toilet, haul-away included",495,"Fixtures"],["Faucet replacement","Yours or ours",225,"Fixtures"],["Garbage disposal install","1/2 HP unit included",385,"Fixtures"],["Tank water heater replacement","40 to 50 gallon, gas or electric",1650,"Hot water"],["Tankless water heater install","Unit, venting and permit",3900,"Hot water"],["Water heater flush","Adds years to the tank",129,"Hot water"],["Water softener install","48k grain unit included",1450,"Hot water"],["Slab leak detection","Electronic and thermal",395,"Leaks"],["Burst pipe repair","Up to 3 feet of PEX",425,"Leaks"],["Hose bib replacement","Frost-free",210,"Leaks"],["Gas line leak test","Whole house",175,"Leaks"]];
+const jobs=[["Unclog kitchen or bath drain","Camera check included if needed",189,"Drains"],["Main sewer line clearing","From an accessible cleanout",349,"Drains"],["Toilet repair","Flapper, fill valve or wax ring",165,"Fixtures"],["Toilet replacement","Standard toilet, haul-away included",495,"Fixtures"],["Faucet or shower valve","Yours or ours",225,"Fixtures"],["Garbage disposal install","1/2 HP unit included",385,"Fixtures"],["Tank water heater replacement","40 to 50 gallon, gas or electric",1650,"Hot water"],["Tankless water heater install","Unit, venting and permit",3900,"Hot water"],["Water heater flush","Adds years to the tank",129,"Hot water"],["Water softener install","48k grain unit included",1450,"Hot water"],["Slab leak detection","Electronic and thermal",395,"Leaks"],["Burst pipe repair","Up to 3 feet of PEX",425,"Leaks"],["Hose bib replacement","Frost-free",210,"Leaks"],["Gas line leak test","Whole house",175,"Leaks"]];
 $('#job').innerHTML=jobs.map((j,i)=>`<option value="${i}">${j[0]}, ${money(j[2])}</option>`).join('')+'<option value="d">Something else, $79 visit</option>';
 const pickJob=i=>{$('#job').value=i};
 
 /* hero */
-const pr=[['Running toilet','A running toilet costs',2,'About 45 min','1558211583-ecfebb03748b'],['Clogged drain','A clogged drain costs',0,'About an hour','1609210884848-2d530cfb2a07'],['Dripping faucet','A new faucet costs',4,'About an hour','1542013936693-884638332954'],['Burst pipe','A burst pipe costs',11,'We come right away','1676210134190-3f2c0d5cf58d'],['No hot water','A new water heater costs',6,'Same day','1620653713380-7a34b773fef8']];
+const pr=[['Burst pipe','A burst pipe costs',11,'We come right away','1676210134190-3f2c0d5cf58d'],['Clogged drain','A clogged drain costs',0,'About an hour','1609210884848-2d530cfb2a07'],['Dripping shower','A dripping shower costs',4,'About an hour','1558211583-ecfebb03748b'],['No hot water','A new water heater costs',6,'Same day','1620653713380-7a34b773fef8']];
 $('#pick').innerHTML=pr.map((p,i)=>`<button type="button" aria-pressed="${!i}">${p[0]}</button>`).join('');
 $('#pics').insertAdjacentHTML('afterbegin',pr.map((p,i)=>`<img src="${U(p[4],1300)}" alt="${p[0]}" class="${i?'':'on'}" ${i?'loading="lazy"':'fetchpriority="high"'}>`).join(''));
 let z=1;
