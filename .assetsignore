@@ -8,3 +8,4 @@ worker
 wrangler.jsonc
 netlify.toml
 README.md
+src
