@@ -40,6 +40,7 @@ nav .in{display:flex;align-items:center;gap:1.8rem;height:4.5rem;width:min(100% 
 .cool{clip-path:inset(0 calc(100% - var(--x)) 0 0);background:var(--ice);color:var(--teal)}
 .cool:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#e3f4f5 22%,#dff2f3cc 48%,#8fd3dc55 100%)}
 .big{position:absolute;z-index:2;right:max(1.25rem,calc(50vw - 56rem));bottom:.02em;font-size:clamp(8rem,min(20.5vw,58vh),34rem);line-height:.8;letter-spacing:-.085em;font-weight:900;white-space:nowrap}
+.hot .big{transition:opacity .25s}.cool .big{right:max(calc(6% + 1.25rem),calc(50vw - 56rem))}
 .big sup{font-size:.55em;vertical-align:top;line-height:1;letter-spacing:0;margin-left:.02em}
 .side .lb{position:absolute;z-index:2;right:max(1.25rem,calc(50vw - 56rem));top:1.6rem;font-weight:700;font-size:1.05rem}.cool .lb{right:auto;left:max(1.25rem,calc(50vw - 56rem))}
 .hero .say{position:absolute;z-index:4;left:max(1.25rem,calc(50vw - 56rem));top:50%;transform:translateY(-50%);width:min(41vw,48rem);color:var(--teal);pointer-events:none}
@@ -136,7 +137,7 @@ footer{background:var(--teal);color:#9fc2c8;padding:4rem 0 3rem;font-size:.95rem
 @media(max-width:860px){
  .hero{height:auto;background:var(--ice);display:flex;flex-direction:column;padding-top:27.5rem}
  .side,.hero input,.div{bottom:auto;height:26rem}.hero .div{top:0}.cool:after{background:linear-gradient(0deg,#8fd3dc88,#dff2f355)}
- .big{font-size:36vw;right:1rem}.dial{width:7rem;height:7rem;top:42%}.dial b{font-size:2.2rem}.dial span{font-size:.68rem}
+ .big{font-size:36vw;right:1rem}.cool .big{right:calc(14% + .6rem)}.dial{width:7rem;height:7rem;top:42%}.dial b{font-size:2.2rem}.dial span{font-size:.68rem}
  .hero .say{position:static;transform:none;width:auto;padding:0 1.25rem 2.5rem}.hero h1{font-size:15.5vw}.hero .say p{margin:1.1rem 0 1.4rem}
  .facts ul{grid-template-columns:1fr 1fr}.hours .hd,.story,.faq,.more{grid-template-columns:minmax(0,1fr)}
  .chart{height:24rem}.words{flex-direction:column;height:30rem}.words b{font-size:26vw}.words p{width:auto;font-size:.95rem}.rr .ctl{grid-template-columns:1fr;gap:1.2rem}.rr .ctl .btn{width:100%}
@@ -202,7 +203,7 @@ const mix=(a,b,t)=>`rgb(${a.map((v,i)=>Math.round(v+(b[i]-v)*t))})`,HOT=[240,96,
 /* hero */
 const hero=$('#top'),hx=$('#hx'),phone=matchMedia('(max-width:860px)');
 function wipe(v){const lo=phone.matches?14:49,hi=phone.matches?86:94;hero.style.setProperty('--x',lo+(hi-lo)*v/100+'%');if(v>99.5)hero.style.setProperty('--x',hi+'%');
- const t=v/100;$('#deg').textContent=Math.round(117-43*t)+'°';$('#dial').style.setProperty('--g',1-t*.72);$('#dial').style.setProperty('--dc',mix(HOT,ICE,t))}
+ const t=v/100;$('#deg').textContent=Math.round(117-43*t)+'°';$('.hot .big').style.opacity=t>.72?0:1;$('#dial').style.setProperty('--g',1-t*.72);$('#dial').style.setProperty('--dc',mix(HOT,ICE,t))}
 let touched=false;hx.addEventListener('input',()=>{touched=true;wipe(+hx.value)});addEventListener('resize',()=>wipe(+hx.value));
 wipe(calm?26:2);if(!calm){let s=0;const go=t=>{if(touched)return;s=s||t;const p=cl((t-s-500)/1900,0,1),e=1-Math.pow(1-p,3),v=2+e*24;hx.value=v;wipe(v);if(p<1)requestAnimationFrame(go)};requestAnimationFrame(go)}
 
