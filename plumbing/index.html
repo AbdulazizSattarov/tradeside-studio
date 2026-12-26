@@ -4,277 +4,297 @@
 <meta charset="utf-8">
 <meta name="robots" content="noindex,follow">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Clearflow Plumbing Austin | Flat, upfront prices</title>
-<meta name="description" content="Austin plumbers with flat, upfront prices listed online. Book a 2-hour arrival window in 30 seconds. 24/7 emergency service.">
+<title>Clearflow Plumbing Austin | Upfront flat prices, 2-hour windows</title>
+<meta name="description" content="Austin plumbers with flat, upfront prices on the website. Look up your job, pick a 2-hour window, book online.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preconnect" href="https://images.unsplash.com">
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400..800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Plus+Jakarta+Sans:wght@400..800&display=swap" rel="stylesheet">
 <style>
-/* Clearflow Plumbing (fictional) — concept site by Tradeside Studio.
-   Deep navy #0c2340, sunshine #ffc83d, sky #eaf2fb. Plus Jakarta Sans. */
-:root{--navy:#0c2340;--navy2:#13305a;--sky:#eaf2fb;--paper:#f7f9fc;--line:#dde5ef;--mute:#5a6779;--sun:#ffc83d;--sun2:#f0b41d;--blue:#1f6fe0;--ok:#1d7a4e;--r:16px}
+/* Clearflow Plumbing (fictional), concept site by Tradeside Studio.
+   Sunshine #ffcb3d is the ground, navy #0b2145 the ink, tap-water blue #2f7df6, hot-line coral #ff6a4d.
+   Bricolage Grotesque for display, Plus Jakarta Sans for text. Everything is round, like pipe. */
+:root{--navy:#0b2145;--navy2:#14315f;--sun:#ffcb3d;--sun2:#f5b915;--blue:#2f7df6;--hot:#ff6a4d;--paper:#f5f8fc;--line:#d7e0ec;--mute:#53627a;--r:2rem}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--navy);font:16px/1.6 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
-h1,h2,h3{font-weight:800;line-height:1.05;margin:0 0 .45em;letter-spacing:-.025em;text-wrap:balance}
-h1{font-size:clamp(40px,6vw,76px)}h2{font-size:clamp(30px,4vw,50px)}h3{font-size:19px;letter-spacing:-.01em}
-p{margin:0 0 1em}a{color:inherit}img{max-width:100%;display:block}
-.wrap{max-width:1220px;margin:0 auto;padding:0 max(4vw,18px)}
-.band{padding:clamp(64px,9vw,120px) 0}
-.eyebrow{display:inline-block;font-size:13px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);margin-bottom:14px}
-.lead{font-size:clamp(17px,1.5vw,19px);color:var(--mute);max-width:36em}
-.btn{display:inline-flex;white-space:nowrap;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;border-radius:14px;background:var(--sun);color:var(--navy);font-weight:800;text-decoration:none;border:0;font-size:16px;cursor:pointer;font-family:inherit;transition:transform .2s,background .2s}
-.btn:hover{background:var(--sun2);transform:translateY(-1px)}
-.btn.line{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px #ffffff66}.btn.line:hover{background:#ffffff14}
-.btn.navy{background:var(--navy);color:#fff}.btn.navy:hover{background:#071833}
+html{scroll-behavior:smooth;font-size:clamp(16px,.5vw + 9px,22px);scroll-padding-top:5.5rem}
+body{margin:0;background:var(--paper);color:var(--navy);font:1rem/1.6 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.d{font-family:"Bricolage Grotesque",sans-serif;font-weight:750;letter-spacing:-.045em;line-height:.94;margin:0;text-wrap:balance}
+h2{font-size:clamp(2.5rem,5.4vw,5.2rem)}h3{font-size:1.4rem;letter-spacing:-.025em;line-height:1.1}
+p{margin:0}a{color:inherit}ul,ol{list-style:none;margin:0;padding:0}img{display:block;max-width:100%}button,input,select{font:inherit;color:inherit}
+.wrap{width:min(100% - 2.5rem,84rem);margin-inline:auto}
+.lead{font-size:1.12rem;color:var(--mute);max-width:34em}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:3.6rem;padding:0 1.8rem;border-radius:99rem;background:var(--navy);color:#fff;font-weight:750;text-decoration:none;border:0;cursor:pointer;white-space:nowrap;transition:background .2s}
+.btn:hover{background:#1c4283}.btn.sun{background:var(--sun);color:var(--navy)}.btn.sun:hover{background:#ffdc7b}
 :focus-visible{outline:3px solid var(--blue);outline-offset:3px}
 
-.alert{background:var(--sun);color:var(--navy);font-size:14px;font-weight:700;text-align:center;padding:9px 16px}
-.alert a{font-weight:800}
-nav{position:sticky;top:0;z-index:20;background:#fffffff0;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;align-items:center;gap:28px;padding-block:14px}
-.logo{display:flex;white-space:nowrap;align-items:center;gap:10px;font-weight:800;font-size:20px;text-decoration:none;letter-spacing:-.02em}
-nav .links{display:flex;gap:26px;margin-left:auto;font-weight:600;font-size:15px}
-nav .links a{text-decoration:none;color:#3b4a5e}nav .links a:hover{color:var(--blue)}
-nav .call{font-weight:800;text-decoration:none;white-space:nowrap}
-nav .btn{min-height:44px;padding:0 18px;font-size:15px}
+nav{position:sticky;top:0;z-index:30;background:var(--sun)}
+nav .in{display:flex;align-items:center;gap:1.8rem;height:4.8rem;width:min(100% - 2.5rem,112rem);margin:auto}
+.logo{display:flex;align-items:center;gap:.55rem;font:800 1.55rem "Bricolage Grotesque";letter-spacing:-.05em;text-decoration:none}
+.links{display:flex;gap:1.7rem;margin-left:auto;font-weight:650;font-size:.95rem}.links a{text-decoration:none}.links a:hover{text-decoration:underline;text-underline-offset:.35em;text-decoration-thickness:2px}
+.sos{display:flex;align-items:center;gap:.6rem;font-weight:750;text-decoration:none;white-space:nowrap}
+.sos:before{content:"";width:.6rem;height:.6rem;border-radius:50%;background:#d7331a}
+nav .btn{min-height:2.9rem;padding:0 1.3rem;font-size:.95rem}
 
-.hero{position:relative;color:#fff;background:#0c2340 url("https://images.unsplash.com/photo-1676210134188-4c05dd172f89?auto=format&fit=crop&w=2000&q=75") 70% center/cover;overflow:hidden}
-.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0a1d36f7 0%,#0a1d36d9 42%,#0a1d3640 80%)}
-.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:40px;align-items:center;padding-block:clamp(72px,10vw,128px)}
-.hero h1 em{font-style:normal;color:var(--sun)}
-.hero .lead{color:#d3deec}
-.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
-.facts{display:flex;flex-wrap:wrap;gap:14px;margin-top:38px}
-.facts div{background:#ffffff12;border:1px solid #ffffff22;border-radius:14px;padding:12px 18px;backdrop-filter:blur(6px);font-size:14px;color:#c9d6e6}
-.facts b{display:block;font-size:24px;color:#fff;line-height:1.15}
-.eta{justify-self:end;width:min(100%,340px);background:#fff;color:var(--navy);border-radius:20px;padding:20px;box-shadow:0 30px 60px -20px #000c}
-.eta .top{display:flex;justify-content:space-between;align-items:center;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
-.live{display:inline-flex;align-items:center;gap:6px;color:var(--ok);letter-spacing:.04em}
-.live:before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor;animation:pulse 1.6s infinite}
-@keyframes pulse{0%{box-shadow:0 0 0 0 #1d7a4e66}100%{box-shadow:0 0 0 10px #1d7a4e00}}
-.eta .min{font-size:40px;font-weight:800;letter-spacing:-.03em;margin:8px 0 2px}
-.track{height:8px;border-radius:9px;background:var(--sky);margin:14px 0;position:relative;overflow:hidden}
-.track i{position:absolute;inset:0 30% 0 0;background:linear-gradient(90deg,var(--blue),#5fa2ff);border-radius:9px}
-.eta .who{display:flex;gap:12px;align-items:center;font-size:14px;line-height:1.35}
-.eta .who img{width:46px;height:46px;border-radius:50%;object-fit:cover;background:#cfd8e3}
+/* hero: the price is the headline */
+.hero{background:var(--sun);padding:0 0 1.25rem}
+.hero .in{width:min(100% - 2.5rem,112rem);margin:auto;display:grid;grid-template-columns:minmax(0,1.42fr) minmax(0,1fr);gap:1.25rem 3rem;min-height:calc(100svh - 6.05rem)}
+.hero .say{display:flex;flex-direction:column;justify-content:space-between;gap:2rem;padding:1.5rem 0 1rem}
+.hero h1{font-size:clamp(2.6rem,5.1vw,6.4rem)}
+.hero h1 .pb{display:block}
+.price{display:flex;font-size:clamp(7.5rem,min(23vw,46vh),30rem);line-height:.8;letter-spacing:-.075em;font-weight:800;font-variant-numeric:tabular-nums;margin:.09em 0 .07em -.04em}
+.price .cur{font-size:.5em;margin:.06em .06em 0 .04em}
+.price .dg{height:.8em;overflow:hidden;display:block;padding-right:.08em;margin-right:-.08em}.price .dg i{display:block;font-style:normal;transition:transform .7s cubic-bezier(.3,1.25,.4,1)}
+.price .dg i span{display:block;height:.8em;line-height:.8}
+.hero .sub{font-size:1.2rem;font-weight:550;max-width:29em;line-height:1.45}
+.pick{display:flex;flex-wrap:wrap;gap:.5rem}
+.pick button{border:2px solid var(--navy);background:none;border-radius:99rem;min-height:3rem;padding:0 1.15rem;font-weight:700;cursor:pointer;transition:background .15s}
+.pick button:hover{background:#ffffff66}.pick button[aria-pressed=true]{background:var(--navy);color:#fff}
+.go{display:flex;flex-wrap:wrap;gap:1.3rem;align-items:center}.go a:last-child{font-weight:750;text-underline-offset:.3em;text-decoration-thickness:2px}
+.pics{position:relative;border-radius:var(--r);overflow:hidden;background:#dca516;min-height:20rem}
+.pics img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;clip-path:circle(0 at 50% 100%);transition:clip-path .9s cubic-bezier(.5,0,.1,1)}
+.pics img.on{clip-path:circle(150% at 50% 100%)}
+.pics .tag{position:absolute;z-index:20;left:1.2rem;right:1.2rem;bottom:1.2rem;background:#fff;border-radius:1.3rem;padding:1rem 1.2rem;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-weight:650;line-height:1.35;font-size:.95rem}
+.pics .tag b{display:block;font-weight:800}.pics .tag span+span{white-space:nowrap;font-weight:800}
 
-.strip{background:#fff;border-bottom:1px solid var(--line)}
-.strip .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px 30px;padding-block:22px;font-weight:700;color:#3b4a5e;font-size:15px}
-.strip span{display:flex;gap:10px;align-items:center}.stars{color:#f5a700;letter-spacing:1px}
+/* house */
+.house{background:var(--navy);color:#fff;border-radius:var(--r) var(--r) 0 0;margin-top:0;padding:clamp(4rem,7vw,7rem) 0 0;position:relative}
+.house-bg{background:var(--sun)}
+.house .hd{display:grid;grid-template-columns:1.3fr .7fr;gap:1.5rem 4rem;align-items:end}.house .lead{color:#b7c6df}
+.cut{position:relative;width:min(100%,112rem);margin:1rem auto 0}
+.cut svg{display:block;width:100%;height:auto}
+.cut .ln{fill:none;stroke:#8fa6cc;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.cut .pipe{fill:none;stroke-width:9;stroke-linecap:round;stroke-linejoin:round;transition:stroke .3s}
+.cut .cold{stroke:#2b5ea8}.cut .hotp{stroke:#8d4a4f}.cut .drain{stroke:#46597c;stroke-width:15}
+.cut .pipe.on{stroke:#5aa2ff}.cut .hotp.on{stroke:var(--hot)}.cut .drain.on{stroke:#b9c8e2}
+.cut .flow{fill:none;stroke:#fff;stroke-width:3;stroke-linecap:round;stroke-dasharray:2 26;opacity:0;animation:fl 1s linear infinite}.cut .flow.on{opacity:.95}
+@keyframes fl{to{stroke-dashoffset:-28}}
+.spot{cursor:pointer}.spot circle{transition:r .2s,fill .2s}.spot:focus{outline:none}.spot:focus-visible .rg{stroke:#fff}
+.spot .rg{fill:#ffcb3d22;stroke:transparent;stroke-width:3}.spot .ct{fill:var(--sun)}.spot.on .ct{fill:#fff}.spot.on .rg{fill:#ffffff40}
+.bill{position:absolute;right:max(1.25rem,3%);top:3%;width:21rem;background:#fff;color:var(--navy);border-radius:1.6rem;padding:1.5rem}
+.bill .d{font-size:4.6rem;margin:.7rem 0 .4rem;letter-spacing:-.065em}
+.bill p{color:var(--mute);font-size:.95rem;margin-bottom:1.2rem;min-height:3.1em}.bill .btn{width:100%}
 
-.prices{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,6vw,80px);align-items:start}
-.pc{background:#fff;border:1px solid var(--line);border-radius:22px;overflow:hidden;box-shadow:0 30px 60px -40px #0c234066}
-.pc .bar{padding:18px;border-bottom:1px solid var(--line);display:flex;gap:10px;align-items:center}
-.search{flex:1;min-height:50px;border:1.5px solid var(--line);border-radius:12px;padding:0 14px 0 42px;font:16px "Plus Jakarta Sans";background:#f7f9fc url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' fill='none' stroke='%235a6779' stroke-width='2'%3E%3Ccircle cx='9' cy='9' r='6'/%3E%3Cpath d='M14 14l4 4'/%3E%3C/svg%3E") 14px center no-repeat}
-.search:focus{outline:none;border-color:var(--blue);background-color:#fff}
-.chips{display:flex;gap:8px;flex-wrap:wrap;padding:0 18px 16px;border-bottom:1px solid var(--line)}
-.chips button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 12px;font:600 13px "Plus Jakarta Sans";color:#3b4a5e;cursor:pointer}
-.chips button[aria-pressed=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
-.list{max-height:520px;overflow:auto}
-.item{display:flex;justify-content:space-between;gap:16px;padding:15px 20px;border-bottom:1px solid #eef2f7;align-items:center}
-.item small{display:block;color:var(--mute);font-size:13px}
-.item b{font-size:18px;white-space:nowrap;font-variant-numeric:tabular-nums}
-.item .bk{font-size:13px;font-weight:800;color:var(--blue);text-decoration:none;margin-left:14px}
-.empty{padding:24px;color:var(--mute)}
-.promise{margin-top:26px;display:grid;gap:14px}
-.promise div{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start}
-.promise i{width:44px;height:44px;border-radius:12px;background:var(--sky);display:grid;place-items:center;font-style:normal;font-size:20px}
-.promise span{color:var(--mute);font-size:15px}
+/* price list */
+.list{background:#fff;padding:clamp(5rem,9vw,9rem) 0}
+.list .hd{display:flex;justify-content:space-between;align-items:end;gap:2rem 4rem;flex-wrap:wrap}
+.find{flex:1 1 20rem;max-width:30rem;position:relative}
+.find input{width:100%;height:4rem;border:0;border-bottom:3px solid var(--navy);background:none;font:650 1.35rem "Bricolage Grotesque";padding:0 3rem 0 0;outline-offset:6px}
+.find input::placeholder{color:#8493aa}.find svg{position:absolute;right:.3rem;top:1.2rem;pointer-events:none}
+.menu{columns:2;column-gap:clamp(2.5rem,6vw,7rem);margin-top:3.5rem}
+.menu section{break-inside:avoid;margin-bottom:2.8rem}
+.menu h3{font-size:1.9rem;margin-bottom:.6rem}
+.menu a{display:grid;grid-template-columns:1fr auto;gap:0 1.5rem;align-items:center;text-decoration:none;padding:.85rem 0;border-bottom:1px solid var(--line);transition:padding .2s}
+.menu a span{font-weight:700;line-height:1.35}.menu a small{display:block;font-weight:450;color:var(--mute);font-size:.88rem}
+.menu a b{font:750 1.7rem "Bricolage Grotesque";letter-spacing:-.04em;padding:.1rem .7rem;border-radius:99rem;transition:background .2s}
+.menu a:hover b{background:var(--sun)}
+.none{font-weight:650;font-size:1.15rem}
+.fine{display:grid;grid-template-columns:repeat(3,1fr);gap:2.5rem;border-top:3px solid var(--navy);padding-top:1.8rem;margin-top:1rem}.fine b{display:block;font-size:1.08rem}.fine span{color:var(--mute)}
 
-.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:40px}
-.sv{position:relative;text-decoration:none;border-radius:var(--r);overflow:hidden;aspect-ratio:4/5;background:#c9d4e2 center/cover;color:#fff;display:flex;align-items:flex-end;transition:transform .3s}
-.sv:hover{transform:translateY(-4px)}
-.sv:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#0a1d36f0 0%,#0a1d3600 60%)}
-.sv div{position:relative;padding:22px}.sv p{color:#d3deec;font-size:15px;margin:0}
-.sv .from{display:inline-block;margin-top:12px;background:var(--sun);color:var(--navy);font-weight:800;font-size:13px;padding:4px 10px;border-radius:8px}
+/* booking */
+.book{padding:clamp(5rem,9vw,9rem) 0}
+.book .g{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:1.25rem;margin-top:3rem;align-items:stretch}
+.week{background:#fff;border-radius:var(--r);padding:clamp(1rem,2vw,2rem);display:grid;grid-template-columns:repeat(6,1fr);gap:.45rem;align-content:start}
+.week .dh{text-align:center;font-weight:650;font-size:.85rem;color:var(--mute);line-height:1.2;padding-bottom:.6rem}.week .dh b{display:block;color:var(--navy);font:750 1.7rem "Bricolage Grotesque";letter-spacing:-.04em}
+.week button{border:0;border-radius:1rem;min-height:4.1rem;background:#e6effc;font-weight:700;cursor:pointer;font-size:.92rem;line-height:1.2;padding:.2rem;transition:background .15s}
+.week button:hover:not(:disabled){background:#c4dafc}
+.week button:disabled{background:repeating-linear-gradient(-45deg,#f1f4f9 0 6px,#e8edf5 6px 8px);color:#98a5b8;cursor:default}
+.week button[aria-pressed=true]{background:var(--sun)}
+.panel{background:var(--navy);color:#fff;border-radius:var(--r);padding:clamp(1.4rem,2.4vw,2.4rem);display:flex;flex-direction:column;gap:1rem}
+.panel label{font-weight:650;font-size:.9rem;display:block;margin-bottom:.35rem;color:#c5d2e8}
+.panel input,.panel select{width:100%;min-height:3.3rem;border-radius:1rem;border:0;background:#fff;color:var(--navy);padding:.5rem 1rem}
+.panel .two{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+.when{font:700 1.7rem/1.1 "Bricolage Grotesque";letter-spacing:-.035em;min-height:2.2em}
+.ok{display:none;background:#d9f3e2;color:#134a2b;border-radius:1rem;padding:1rem}
 
-.book{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:start}
-.days,.slots{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
-.pill{border:1.5px solid var(--line);background:#fff;border-radius:12px;padding:10px 14px;font:600 14px "Plus Jakarta Sans";color:var(--navy);cursor:pointer;min-height:48px;line-height:1.25;text-align:left}
-.pill b{display:block;font-size:15px}
-.pill[aria-pressed=true]{border-color:var(--navy);background:var(--navy);color:#fff}
-.pill:disabled{opacity:.4;cursor:not-allowed;text-decoration:line-through}
-.panel{background:#fff;border:1px solid var(--line);border-radius:22px;padding:clamp(22px,3vw,34px);box-shadow:0 30px 60px -40px #0c234066}
-.panel label{display:block;font-weight:700;font-size:14px;margin:14px 0 6px}
-.panel input,.panel select{width:100%;min-height:52px;font:16px "Plus Jakarta Sans";padding:10px 14px;border:1.5px solid var(--line);border-radius:12px;background:#f7f9fc;color:var(--navy)}
-.panel input:focus,.panel select:focus{outline:none;border-color:var(--blue);background:#fff}
-.sum{margin:18px 0;padding:14px;border-radius:12px;background:var(--sky);font-size:14px;font-weight:600}
-.ok{display:none;margin-top:14px;background:#e6f4ec;border:1px solid #a6d4b9;padding:14px;border-radius:12px;color:#155c3a}
+/* tracker */
+.track{width:min(100% - 2.5rem,112rem);margin:0 auto;background:#cfe2fd;border-radius:var(--r);overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);min-height:40rem}
+.track .t{padding:clamp(1.6rem,4vw,4.5rem);display:flex;flex-direction:column;justify-content:space-between;gap:2rem}
+.track .eta{font-size:clamp(5rem,10vw,11rem);line-height:.8;letter-spacing:-.07em;font-variant-numeric:tabular-nums}
+.track .eta small{font-size:.25em;letter-spacing:-.03em;margin-left:.2em}
+.map{position:relative;min-height:22rem}.map svg{position:absolute;inset:0;width:100%;height:100%}
+.sms{position:absolute;right:1.5rem;bottom:1.5rem;width:min(21rem,calc(100% - 3rem));background:#fff;border-radius:1.4rem 1.4rem .3rem 1.4rem;padding:1rem 1.2rem;font-size:.95rem;line-height:1.45;box-shadow:0 1.5rem 3rem -1.5rem #0b214588}
+.sms div{display:flex;gap:.7rem;align-items:center;margin-bottom:.5rem;font-weight:750;line-height:1.2}.sms img{width:2.6rem;height:2.6rem;border-radius:50%;object-fit:cover}.sms small{display:block;color:var(--mute);font-weight:500}
 
-.dark{background:var(--navy);color:#fff}.dark .lead{color:#b8c6d8}
-.rvs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:40px}
-.rv{margin:0;background:var(--navy2);border:1px solid #ffffff14;border-radius:var(--r);padding:24px;display:flex;flex-direction:column}
-.rv p{margin:12px 0 18px;color:#e3ebf5}
-.rv .who{margin-top:auto;display:flex;gap:12px;align-items:center;font-size:14px}
-.rv .who span{display:block;color:#9fb1c8;font-size:13px}
-.av{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;color:var(--navy);font-weight:800;flex:none;background:var(--sun)}
-.score{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
-.score b{font-size:48px;line-height:1;letter-spacing:-.03em}
+/* emergency */
+.leak{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);width:min(100% - 2.5rem,112rem);margin:1.25rem auto 0;gap:1.25rem}
+.leak .ph{border-radius:var(--r);overflow:hidden;min-height:34rem;position:relative;background:#222}.leak .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.leak .tx{background:var(--hot);border-radius:var(--r);padding:clamp(1.6rem,4vw,4.5rem);display:flex;flex-direction:column;justify-content:space-between;gap:2.5rem}
+.leak ol{counter-reset:a}.leak li{counter-increment:a;display:grid;grid-template-columns:3rem 1fr;font-size:1.12rem;font-weight:600;line-height:1.4;padding:.9rem 0;border-top:2px solid #0b214540}
+.leak li:before{content:counter(a);font:800 1.7rem/1 "Bricolage Grotesque"}
+.leak .tel{font:800 clamp(2.2rem,4.4vw,5rem)/1 "Bricolage Grotesque";letter-spacing:-.06em;text-decoration:none;white-space:nowrap}
 
-.club{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
-.card{background:#fff;border:2px solid var(--navy);border-radius:24px;padding:clamp(24px,3vw,36px);position:relative}
-.card .tag{position:absolute;top:-14px;left:24px;background:var(--sun);font-weight:800;font-size:12px;padding:5px 12px;border-radius:999px;letter-spacing:.06em;text-transform:uppercase}
-.card .p{font-size:52px;font-weight:800;letter-spacing:-.03em;line-height:1}
-.card ul{padding:0;list-style:none;margin:20px 0 24px;display:grid;gap:10px}
-.card li:before{content:"✓";color:var(--ok);font-weight:800;margin-right:10px}
+/* reviews */
+.rv{padding:clamp(5rem,9vw,9rem) 0}
+.rv .g{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:3rem;margin-top:3.5rem;align-items:start}
+.rv blockquote{margin:0;border-top:3px solid var(--navy);padding-top:1.3rem;font-size:1.12rem;line-height:1.5}
+.rv blockquote:first-child{font:650 clamp(1.6rem,2.7vw,2.7rem)/1.12 "Bricolage Grotesque";letter-spacing:-.035em}
+.rv cite{display:block;font:700 .95rem/1.4 "Plus Jakarta Sans";letter-spacing:0;margin-top:1.4rem}.rv cite span{display:block;font-weight:450;color:var(--mute)}
 
-.faq{max-width:860px}
-details{border-bottom:1px solid var(--line);padding:18px 0}
-summary{cursor:pointer;font-weight:700;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+/* club */
+.club{position:relative;width:min(100% - 2.5rem,112rem);margin:auto;border-radius:var(--r);overflow:hidden;min-height:44rem;display:flex;align-items:end;background:#1c7d93}
+.club>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.club .card{position:relative;margin:1.25rem;background:#fff;border-radius:1.5rem;padding:clamp(1.5rem,3vw,3rem);width:min(34rem,100%)}
+.club h2{font-size:clamp(2.2rem,3.8vw,3.8rem)}
+.club .pr{display:flex;align-items:end;gap:.6rem;margin:1.6rem 0 1rem}.club .pr b{font:800 5rem/.8 "Bricolage Grotesque";letter-spacing:-.07em}
+.club li{padding:.65rem 0;border-top:1px solid var(--line);font-weight:600}.club .btn{width:100%;margin-top:1.2rem}
+
+.faq{padding:clamp(5rem,9vw,9rem) 0;display:grid;grid-template-columns:.8fr 1.2fr;gap:3rem 6rem}
+details{background:#fff;border-radius:1.4rem;margin-bottom:.6rem;padding:0 1.5rem}
+summary{cursor:pointer;list-style:none;font:700 1.3rem/1.2 "Bricolage Grotesque";letter-spacing:-.025em;padding:1.35rem 0;display:flex;justify-content:space-between;gap:1rem;align-items:center}
 summary::-webkit-details-marker{display:none}
-summary:after{content:"+";font-size:24px;line-height:1;color:var(--blue);transition:transform .2s}
-details[open] summary:after{transform:rotate(45deg)}
-details p{color:var(--mute);margin:12px 0 0}
+summary:after{content:"";flex:none;width:1.1rem;height:1.1rem;background:linear-gradient(currentColor,currentColor) center/100% 3px no-repeat,linear-gradient(currentColor,currentColor) center/3px 100% no-repeat;transition:transform .25s}details[open] summary:after{transform:rotate(45deg)}
+details p{color:var(--mute);padding-bottom:1.5rem;max-width:40em}
 
-footer{background:#071833;color:#9fb1c8;font-size:14px;padding:56px 0 96px}
-footer .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px}
-footer b{color:#fff;display:block;margin-bottom:8px}
-footer .demo{grid-column:1/-1;border-top:1px solid #ffffff1a;padding-top:22px;font-size:13px}
+footer{background:var(--navy);color:#a9b9d4;padding:4rem 0 3rem;font-size:.95rem}footer .wrap{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:2rem}footer b{color:#fff;display:block}footer .logo{color:#fff;margin-bottom:.8rem}
+.demo{grid-column:1/-1;border-top:1px solid #ffffff26;padding-top:1.4rem;font-size:.85rem}
 .mbar{display:none}
-.rev{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}.rev.in{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){.rev{opacity:1;transform:none;transition:none}.live:before{animation:none}html{scroll-behavior:auto}}
-@media(max-width:1120px){nav .links{display:none}}
-@media(max-width:1000px){nav .links{display:none}.rvs{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:860px){.hero .wrap,.prices,.book,.club{grid-template-columns:minmax(0,1fr)}.eta{justify-self:start}.svc{grid-template-columns:minmax(0,1fr)}.sv{aspect-ratio:16/10}footer .wrap{grid-template-columns:1fr}}
-@media(max-width:600px){nav .btn{display:none}.mbar{display:grid;grid-template-columns:1fr 1.3fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#0c2340f2;backdrop-filter:blur(10px)}.mbar a{min-height:50px;font-size:15px;padding:0 12px}}
+
+@media(max-width:1080px){.links{display:none}.sos{margin-left:auto}}
+@media(max-width:860px){
+ .hero .in,.house .hd,.book .g,.track,.leak,.rv .g,.faq{grid-template-columns:minmax(0,1fr)}
+ .hero .in{min-height:0}.hero .say{padding:.8rem 0 0;gap:1.4rem}.price{font-size:39vw}.price.long{font-size:30vw}.hero .sub{font-size:1.05rem}.pics{min-height:22rem}
+ .pick button{min-height:2.7rem;padding:0 .95rem;font-size:.93rem}
+ .cut{overflow-x:auto;overflow-y:hidden;scrollbar-width:none}.cut svg{width:780px;max-width:none}
+ .bill{position:sticky;left:1.25rem;right:auto;top:auto;width:calc(100vw - 2.5rem);margin:-.5rem 0 1.25rem 1.25rem}.bill .d{font-size:3.6rem}
+ .menu{columns:1}.fine{grid-template-columns:1fr;gap:1.2rem}
+ .week{gap:.3rem;padding:.8rem}.week button{min-height:3.4rem;font-size:.74rem;border-radius:.7rem}.week .dh{font-size:.7rem}.week .dh b{font-size:1.3rem}
+ .track{min-height:0}.map{min-height:26rem}.leak .ph{min-height:20rem}.leak .tel{font-size:11vw}
+ nav .btn{display:none}footer .wrap{grid-template-columns:1fr}footer{padding-bottom:7.5rem}
+ .mbar{display:grid;grid-template-columns:1fr 1.4fr;gap:.5rem;position:fixed;inset:auto .6rem calc(.6rem + env(safe-area-inset-bottom));z-index:40}
+ .mbar .btn{padding:0 1rem;box-shadow:0 .6rem 1.6rem -.4rem #0b2145aa}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
-<div class="alert">Burst pipe or no water? 24/7 emergency line <a href="tel:+15125550192">(512) 555-0192</a> · average arrival 58 minutes</div>
-<nav><div class="wrap">
-  <a class="logo" href="#top" aria-label="Clearflow Plumbing home"><svg width="36" height="36" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#0c2340"/><path d="M20 8c5.5 7.6 9 12.6 9 16.6a9 9 0 0 1-18 0C11 20.6 14.5 15.6 20 8z" fill="#ffc83d"/><path d="M16 25a4.5 4.5 0 0 0 4.5 4.5" stroke="#0c2340" stroke-width="2.6" fill="none" stroke-linecap="round"/></svg>Clearflow</a>
-  <div class="links"><a href="#prices">Prices</a><a href="#services">Services</a><a href="#book">Book</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a></div>
-  <a class="call" href="tel:+15125550192">(512) 555-0192</a>
+<nav><div class="in">
+  <a class="logo" href="#top" aria-label="Clearflow Plumbing home"><svg width="26" height="32" viewBox="0 0 26 32" aria-hidden="true"><path d="M13 0c7 9.500 13 15.500 13 20.500A12 12 0 0 1 13 32 12 12 0 0 1 0 20.500C0 15.500 6 9.500 13 0z" fill="#0b2145"/><path d="M7 20.500a6 6 0 0 0 6 6" stroke="#ffcb3d" stroke-width="3.500" fill="none" stroke-linecap="round"/></svg>Clearflow</a>
+  <div class="links"><a href="#house">Find the problem</a><a href="#prices">All prices</a><a href="#book">Book</a><a href="#reviews">Reviews</a><a href="#faq">Questions</a></div>
+  <a class="sos" href="tel:+15125550192">24/7: (512) 555-0192</a>
   <a class="btn" href="#book">Book a plumber</a>
 </div></nav>
 
-<header class="hero" id="top"><div class="wrap">
-  <div>
-    <span class="eyebrow" style="color:var(--sun)">Austin · licensed master plumbers</span>
-    <h1>Plumbers who tell you <em>the price first.</em></h1>
-    <p class="lead">Every job has a flat, upfront price listed right on this page. No hourly meter, no trip-charge surprises. Book a 2-hour arrival window in 30 seconds.</p>
-    <div class="cta"><a class="btn" href="#book">Book a plumber</a><a class="btn line" href="#prices">See all prices</a></div>
-    <div class="facts"><div><b>$0</b>trip fee in Austin</div><div><b>2 hr</b>arrival windows</div><div><b>1 yr</b>warranty on every repair</div></div>
+<header class="hero" id="top"><div class="in">
+  <div class="say">
+    <h1><span class="pb" id="pb">A burst pipe costs</span><span class="price" id="price" aria-hidden="true"></span><span id="psr" style="position:absolute;width:1px;height:1px;overflow:hidden">$165</span></h1>
+    <div class="pick" id="pick" role="group" aria-label="What is wrong?"></div>
+    <p class="sub">Parts, labor and tax. That's the whole bill, and you know it before you call. Clearflow is Austin's flat-price plumber.</p>
+    <div class="go"><a class="btn" href="#book" id="heroBook">Book it for today</a><a href="#prices">See all 14 prices</a></div>
   </div>
-  <aside class="eta rev" aria-label="Example live arrival tracker">
-    <div class="top"><span>Your plumber</span><span class="live">On the way</span></div>
-    <div class="min" id="eta">18 min</div>
-    <div style="color:var(--mute);font-size:14px">Arriving 10:42 am · Water heater replacement</div>
-    <div class="track"><i id="trk"></i></div>
-    <div class="who"><img src="https://images.unsplash.com/photo-1676210133055-eab6ef033ce3?auto=format&fit=crop&w=120&h=120&q=70" alt=""><div><b>Mike D.</b><br><span style="color:var(--mute)">Master plumber · TX M-41872</span></div></div>
-  </aside>
+  <div class="pics" id="pics"><div class="tag"><span><b id="tg">Toilet repair</b><span id="tg2">Flapper, fill valve or wax ring</span></span><span id="tg3">About 45 min</span></div></div>
 </div></header>
 
-<div class="strip"><div class="wrap">
-  <span><span class="stars" aria-hidden="true">★★★★★</span>4.9 · 1,180 Google reviews</span>
-  <span>✓ Texas-licensed &amp; insured</span>
-  <span>✓ Background-checked plumbers</span>
-  <span>✓ Pay only when it's fixed</span>
-</div></div>
+<div class="house-bg"><section class="house" id="house">
+  <div class="wrap hd"><h2>Where does it hurt?</h2><p class="lead">Tap the spot in the house. We'll show you which pipe it is, what's usually wrong and what it costs to fix.</p></div>
+  <div class="cut"><svg viewBox="0 0 1400 760" id="cut" role="group" aria-label="Cutaway of a house and its plumbing">
+    <rect y="600" width="1400" height="160" fill="#081833"/><path class="ln" d="M0 600H1400" stroke-width="4"/>
+    <path d="M190 200 580 50l390 150v400H190z" fill="#12305e"/>
+    <path d="M190 200h340v190H190z" fill="#183b70"/><path d="M630 400h340v200H630z" fill="#183b70"/>
+    <g class="ln"><path d="M150 216 580 50l430 166M190 202v398M970 202v398M190 390H970M530 200v190M630 390v210M190 600h780v26H190z"/>
+      <!-- bath --><path d="M210 390V240M205 255h40M238 255v14M226 269h24M206 376h110v-52H206"/><path d="M430 388v-26h34c14 0 22-10 22-24h-60M486 338v-44h22v94h-78"/><path d="M336 388v-52h56v52M330 336h68M364 336v-20h-12"/>
+      <!-- bedroom --><path d="M640 388v-60M640 352h190v36M660 352v-16h50v16M740 270h90v-50h-90zM785 220v50M900 388v-90M880 298h40l-8-30h-24z"/>
+      <!-- kitchen --><path d="M220 600V500M430 600V500M210 500h232M326 500v100M290 500v20h50v-20M315 500v-34c0-16 22-16 22 0v6M470 600V440h80v160M470 510h80M540 460v30M210 460h70v-50h-70zM350 460h80v-50h-80"/>
+      <!-- garage --><path d="M820 600V470c0-14 80-14 80 0v130zM820 480c10 10 70 10 80 0M845 540h30M650 600v-90h90v90M695 555m-26 0a26 26 0 1 0 52 0a26 26 0 1 0-52 0M650 528h90"/>
+      <!-- outside --><path d="M1080 600c-30-70 0-130 40-130s70 60 40 130M1120 600v-90"/><path d="M40 600c-20-50 0-90 26-90s48 40 26 90"/></g>
+    <g id="pipes"></g><g id="spots"></g>
+  </svg>
+  <div class="bill" aria-live="polite"><h3 id="bn"></h3><div class="d" id="bp"></div><p id="bd"></p><a class="btn sun" href="#book" id="bb">Book this repair</a></div></div>
+</section></div>
 
-<section class="band" id="prices"><div class="wrap prices">
-  <div class="rev">
-    <span class="eyebrow">The Clearflow price card</span>
-    <h2>Look up your price before you call.</h2>
-    <p class="lead">Flat prices for the jobs Austin homes need most. Parts and labor included.</p>
-    <div class="promise">
-      <div><i>🔒</i><p><b>The price doesn't move.</b><br><span>If the job turns out bigger, you approve the new price before we start.</span></p></div>
-      <div><i>🧾</i><p><b>Not on the list?</b><br><span>Book a $79 diagnostic visit. It's credited to the repair.</span></p></div>
-      <div><i>🛠️</i><p><b>1-year warranty</b><br><span>Parts and labor on every repair, in writing.</span></p></div>
-    </div>
-  </div>
-  <div class="pc rev">
-    <div class="bar"><label for="q" class="sr" style="position:absolute;left:-9999px">Search jobs</label><input class="search" id="q" type="search" placeholder="Search: water heater, toilet, leak…"></div>
-    <div class="chips" id="cats"></div>
-    <div class="list" id="tb"></div>
-  </div>
+<section class="list" id="prices"><div class="wrap">
+  <div class="hd"><h2>The whole price list</h2><div class="find"><input id="q" type="search" placeholder="Search: heater, leak, toilet" aria-label="Search prices"><svg width="26" height="26" fill="none" stroke="#0b2145" stroke-width="3"><circle cx="11" cy="11" r="8"/><path d="M17 17l7 7"/></svg></div></div>
+  <div class="menu" id="menu"></div>
+  <div class="fine"><div><b>The price doesn't move</b><span>If the job turns out bigger, you approve a new price before we touch it.</span></div><div><b>Not on the list?</b><span>A $79 visit finds the problem. It comes off the repair.</span></div><div><b>One-year warranty</b><span>Parts and labor on every repair, in writing.</span></div></div>
 </div></section>
 
-<section class="band" id="services" style="background:#fff"><div class="wrap">
-  <div class="rev"><span class="eyebrow">What we fix</span><h2>Most-booked jobs this month</h2></div>
-  <div class="svc">
-    <a class="sv rev" href="#book" style="background-image:url('https://images.unsplash.com/photo-1676210134190-3f2c0d5cf58d?auto=format&fit=crop&w=800&q=70')"><div><h3>Water heaters</h3><p>Same-day tank and tankless replacement, haul-away included.</p><span class="from">From $1,650</span></div></a>
-    <a class="sv rev" href="#book" style="background-image:url('https://images.unsplash.com/photo-1749532125405-70950966b0e5?auto=format&fit=crop&w=800&q=70')"><div><h3>Drains &amp; sewer</h3><p>Clogs cleared with a camera check so it stays clear.</p><span class="from">From $189</span></div></a>
-    <a class="sv rev" href="#book" style="background-image:url('https://images.unsplash.com/photo-1770941326576-eb1520695ec8?auto=format&fit=crop&w=800&q=70')"><div><h3>Leaks &amp; fixtures</h3><p>Faucets, toilets, hose bibs and slab leak detection.</p><span class="from">From $165</span></div></a>
-  </div>
+<section class="book" id="book"><div class="wrap">
+  <h2>Pick a two-hour window</h2>
+  <div class="g"><div class="week" id="week" role="group" aria-label="Arrival windows"></div>
+  <form class="panel" id="f"><div class="when" id="when">Choose a time that works for you.</div>
+    <div><label for="job">What do you need?</label><select id="job"></select></div>
+    <div class="two"><div><label for="nm">Name</label><input id="nm" required autocomplete="name"></div><div><label for="zp">ZIP code</label><input id="zp" inputmode="numeric" maxlength="5" required placeholder="787"></div></div>
+    <div><label for="ph">Mobile number</label><input id="ph" type="tel" required autocomplete="tel"></div>
+    <button class="btn sun" type="submit" style="margin-top:auto">Confirm booking</button><div class="ok" id="ok" role="status"></div>
+  </form></div>
 </div></section>
 
-<section class="band" id="book"><div class="wrap book">
-  <div class="rev">
-    <span class="eyebrow">Online booking</span>
-    <h2>Pick your arrival window</h2>
-    <p class="lead">Choose a day and a 2-hour window. We text you when your plumber is 20 minutes away.</p>
-    <div class="days" id="days" role="group" aria-label="Day"></div>
-    <div class="slots" id="slots" role="group" aria-label="Arrival window"></div>
-  </div>
-  <form class="panel rev" id="f">
-    <label for="job" style="margin-top:0">What do you need?</label><select id="job"></select>
-    <label for="nm">Your name</label><input id="nm" required autocomplete="name">
-    <label for="ph">Mobile number</label><input id="ph" type="tel" required autocomplete="tel">
-    <label for="zp">ZIP code</label><input id="zp" inputmode="numeric" maxlength="5" required placeholder="787xx">
-    <div class="sum" id="sum">Pick a day and window on the left.</div>
-    <button class="btn navy" type="submit" style="width:100%">Confirm booking</button>
-    <div class="ok" id="ok" role="status"></div>
-  </form>
-</div></section>
+<section class="track" aria-label="Live arrival tracker">
+  <div class="t"><div><h2>Watch Mike get closer</h2><p class="lead" style="margin-top:1.4rem;color:#34496c">Once he's on the way you get a link with a live map. No waiting around from 8 to 5.</p></div><div class="d eta"><span id="eta">18</span><small>min away</small></div></div>
+  <div class="map"><svg viewBox="0 0 900 640" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="900" height="640" fill="#bcd6fb"/>
+    <g stroke="#e9f2ff" stroke-width="26" fill="none" stroke-linecap="round"><path d="M-20 110H920M-20 300H920M-20 500H920M130-20V660M330-20V660M560-20V660M770-20V660"/></g><path d="M-20 640C200 560 260 400 450 390S760 250 920 210" stroke="#6fa6f5" stroke-width="44" fill="none"/><g stroke="#e9f2ff" stroke-width="26"><path d="M330 340v130M560 300v120M770 200v140"/></g>
+    <g fill="#a9caf8"><rect x="160" y="140" width="135" height="125" rx="14"/><rect x="590" y="330" width="60" height="70" rx="12"/><rect x="365" y="140" width="80" height="60" rx="12"/><rect x="600" y="20" width="135" height="60" rx="12"/><rect x="800" y="330" width="90" height="135" rx="14"/></g><rect x="360" y="530" width="165" height="90" rx="14" fill="#a5dbbd"/>
+    <path id="route" d="M130 560V500H330V300H560V110H770V60" stroke="#0b2145" stroke-width="9" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1 18"/>
+    <path id="done" d="M130 560V500H330V300H560V110H770V60" stroke="#0b2145" stroke-width="9" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+    <g transform="translate(770 52)"><circle r="30" fill="#ff6a4d"/><path d="M-13 3 0-10 13 3M-9 0v11H9V0" stroke="#fff" stroke-width="4" fill="none" stroke-linejoin="round" stroke-linecap="round"/></g>
+    <g id="van"><circle r="31" fill="#ffcb3d" stroke="#0b2145" stroke-width="5"/><path d="M-15-8H4V8h-19zM4-3h8l5 6v5H4z" fill="#0b2145"/><circle cx="-8" cy="9" r="4.500" fill="#fff" stroke="#0b2145" stroke-width="2.500"/><circle cx="9" cy="9" r="4.500" fill="#fff" stroke="#0b2145" stroke-width="2.500"/></g></svg>
+    <div class="sms"><div><img src="https://images.unsplash.com/photo-1676210133055-eab6ef033ce3?auto=format&fit=crop&w=140&h=140&q=70" alt=""><span>Mike D.<small>Master plumber, TX M-41872</small></span></div><span id="smst">Hi, it's Mike from Clearflow. I've got your new flapper on the truck. See you soon.</span></div></div>
+</section>
 
-<section class="band dark" id="reviews"><div class="wrap">
-  <div class="score rev"><div style="flex:1 1 360px"><span class="eyebrow" style="color:var(--sun)">Reviews</span><h2 style="margin:0">Austin trusts the price card</h2></div><div style="display:flex;gap:14px;align-items:center"><b>4.9</b><div><div class="stars">★★★★★</div><span style="color:#9fb1c8;font-size:14px">1,180 reviews on Google</span></div></div></div>
-  <div class="rvs" id="revs"></div>
-</div></section>
+<section class="leak"><div class="ph"><img src="https://images.unsplash.com/photo-1542013936693-884638332954?auto=format&fit=crop&w=1400&q=72" alt="Water splashing hard from a kitchen tap" loading="lazy"></div>
+  <div class="tx"><h2>Water everywhere? Do this first.</h2><ol><li>Turn the main valve clockwise until it stops. It's by the street or where the pipe enters the house.</li><li>Open the lowest tap you have to drain what's left.</li><li>Call us. Someone picks up day and night, and we average 58 minutes to your door.</li></ol><a class="tel" href="tel:+15125550192">(512) 555-0192</a></div></section>
 
-<section class="band"><div class="wrap club">
-  <div class="rev"><span class="eyebrow">Clearflow Club</span><h2>Never pay full price for plumbing again.</h2><p class="lead">A yearly whole-home check catches small leaks before they become insurance claims. Members also skip the line.</p></div>
-  <div class="card rev"><span class="tag">Most Austin homes</span><div class="p">$15<span style="font-size:18px;font-weight:600;color:var(--mute)"> /month</span></div><ul><li>Yearly whole-home plumbing inspection</li><li>Water heater flush included</li><li>15% off every price on the card</li><li>Priority arrival, even on weekends</li></ul><a class="btn navy" href="#book" style="width:100%">Join with my first visit</a></div>
-</div></section>
+<section class="wrap rv" id="reviews"><h2>4.9 stars from 1,180 Austin homes</h2><div class="g">
+  <blockquote>The water heater died on a Sunday. I booked online, Mike showed up in the window and the price was exactly what the website said.<cite>Jasmine R.<span>Round Rock, Google review</span></cite></blockquote>
+  <blockquote>First plumber I've used who didn't find a bunch of extra problems. Flat price, clean work, gone in an hour.<cite>Tom H.<span>South Austin, Google review</span></cite></blockquote>
+  <blockquote>I compared their price list to two quotes. Clearflow was cheaper and actually showed up on time.<cite>Elena V.<span>Cedar Park, Google review</span></cite></blockquote></div></section>
 
-<section class="band" id="faq" style="background:#fff;padding-top:clamp(56px,7vw,96px)"><div class="wrap faq">
-  <span class="eyebrow">FAQ</span><h2>Questions people ask</h2>
-  <div id="fq"></div>
-</div></section>
+<section class="club" id="club"><img src="https://images.unsplash.com/photo-1769376695235-d3253548a5d7?auto=format&fit=crop&w=2200&q=74" alt="Polished copper pipes on a blue wall" loading="lazy">
+  <div class="card"><h2>Join the Club. Skip the drama.</h2><div class="pr"><b>$15</b><span>a month,<br>cancel any time</span></div><ul><li>Whole-home plumbing check every year</li><li>Water heater flush included</li><li>15% off every price on this site</li><li>First in line, weekends too</li></ul><a class="btn" href="#book">Join with my first visit</a></div></section>
 
-<footer><div class="wrap">
-  <div><b>Clearflow Plumbing</b>Flat-price plumbing for Austin homes.<br>Austin, TX · <a href="tel:+15125550192">(512) 555-0192</a></div>
-  <div><b>Hours</b>Office Mon–Fri 7am–7pm<br>Emergencies 24/7</div>
-  <div><b>Service area</b>Austin · Round Rock · Cedar Park<br>Pflugerville · Bee Cave · Buda</div>
-  <div class="demo">Concept website by Tradeside Studio. Clearflow Plumbing is a fictional business; reviews, license numbers and people are sample content. Photos: Unsplash.</div>
-</div></footer>
-<div class="mbar"><a class="btn line" href="tel:+15125550192">Call 24/7</a><a class="btn" href="#book">Book a plumber</a></div>
+<section class="wrap faq" id="faq"><h2>Fair questions</h2><div id="fq"></div></section>
+
+<footer><div class="wrap"><div><span class="logo">Clearflow</span>Flat-price plumbing for Austin homes.<br>Austin, TX. <a href="tel:+15125550192">(512) 555-0192</a></div><div><b>Hours</b>Office Monday to Friday, 7am to 7pm<br>Emergencies 24/7</div><div><b>Service area</b>Austin, Round Rock, Cedar Park, Pflugerville, Bee Cave, Buda</div>
+  <div class="demo">Concept website by <a href="/">Tradeside Studio</a>. Clearflow Plumbing is a fictional business; reviews, license numbers and people are sample content. Photos: Unsplash.</div></div></footer>
+<div class="mbar"><a class="btn" href="tel:+15125550192">Call 24/7</a><a class="btn sun" href="#book">Book a plumber</a></div>
 
 <script>
 {
-const $=s=>document.querySelector(s);
-const jobs=[["Unclog kitchen or bath drain","Includes camera check if needed",189,"Drains"],["Main sewer line clearing","From accessible cleanout",349,"Drains"],["Toilet repair","Flapper, fill valve or wax ring",165,"Fixtures"],["Toilet replacement","Standard toilet, haul-away included",495,"Fixtures"],["Faucet replacement","You supply or we supply",225,"Fixtures"],["Garbage disposal install","1/2 HP unit included",385,"Fixtures"],["Tank water heater replacement","40–50 gal gas or electric",1650,"Water heaters"],["Tankless water heater install","Unit, venting, permit",3900,"Water heaters"],["Water heater flush","Extends heater life",129,"Water heaters"],["Slab leak detection","Electronic + thermal",395,"Leaks"],["Burst pipe repair","Up to 3 ft of PEX",425,"Leaks"],["Water softener install","Unit included, 48k grain",1450,"Water heaters"],["Hose bib replacement","Frost-free",210,"Leaks"],["Gas line leak test","Whole house",175,"Leaks"]];
-const money=n=>'$'+n.toLocaleString('en-US');
-const cats=["All","Drains","Fixtures","Water heaters","Leaks"];let cat="All";
-$('#cats').innerHTML=cats.map(c=>`<button type="button" aria-pressed="${c==='All'}">${c}</button>`).join('');
-const tb=$('#tb');
-const render=()=>{const q=$('#q').value.toLowerCase();const f=jobs.map((j,i)=>[...j,i]).filter(j=>(cat==='All'||j[3]===cat)&&(j[0]+' '+j[1]).toLowerCase().includes(q));
- tb.innerHTML=f.length?f.map(([t,d,p,,i])=>`<div class="item"><div>${t}<small>${d}</small></div><div style="display:flex;align-items:center"><b>${money(p)}</b><a class="bk" href="#book" data-j="${i}">Book</a></div></div>`).join(''):`<div class="empty">No match. Book a $79 diagnostic and we'll price it on site.</div>`};
-$('#q').addEventListener('input',render);
-$('#cats').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cat=b.textContent;$('#cats').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));render()});
-render();
-$('#job').innerHTML=jobs.map(([t,,p],i)=>`<option value="${i}">${t} — ${money(p)}</option>`).join('')+'<option value="d">Something else — $79 diagnostic</option>';
-tb.addEventListener('click',e=>{const a=e.target.closest('.bk');if(a)$('#job').value=a.dataset.j});
-const days=$('#days'),slots=$('#slots'),win=["8–10am","10am–12pm","12–2pm","2–4pm","4–6pm"];
-let selD=null,selS=null;const today=new Date();
-const dlist=[...Array(6)].map((_,i)=>{const d=new Date(today);d.setDate(d.getDate()+i);return d});
-days.innerHTML=dlist.map((d,i)=>`<button type="button" class="pill" data-i="${i}" aria-pressed="false">${i===0?'Today':i===1?'Tomorrow':d.toLocaleDateString('en-US',{weekday:'short'})}<b>${d.toLocaleDateString('en-US',{month:'short',day:'numeric'})}</b></button>`).join('');
-const full=(d,s)=>(d*7+s*3)%5===0;
-function drawSlots(){slots.innerHTML=win.map((w,s)=>{const past=selD===0&&today.getHours()>=8+s*2;const dis=selD===null||past||full(selD,s);return `<button type="button" class="pill" data-s="${s}" aria-pressed="${selS===s}" ${dis?'disabled':''}>${w}</button>`}).join('');summ()}
-function summ(){$('#sum').textContent=selD===null||selS===null?'Pick a day and window on the left.':`Arrival: ${dlist[selD].toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'})}, ${win[selS]}. You pay only after the job is done.`}
-days.addEventListener('click',e=>{const b=e.target.closest('.pill');if(!b)return;selD=+b.dataset.i;selS=null;days.querySelectorAll('.pill').forEach(x=>x.setAttribute('aria-pressed',x===b));drawSlots()});
-slots.addEventListener('click',e=>{const b=e.target.closest('.pill');if(!b||b.disabled)return;selS=+b.dataset.s;drawSlots()});
-drawSlots();
-$('#f').addEventListener('submit',e=>{e.preventDefault();const ok=$('#ok');ok.style.display='block';if(selD===null||selS===null){ok.style.background='#fff4d6';ok.style.color='#6b4e00';ok.textContent='Please choose a day and arrival window first.';return}ok.style.background='';ok.style.color='';ok.textContent='Booked! On a live site you get a text confirmation right now, and the job lands in the owner\'s dispatch calendar.'});
-const revs=[["Water heater died on a Sunday. Booked online, Mike showed up in the window and the price was exactly what the website said.","Jasmine R.","Round Rock"],["First plumber I've used who didn't 'find' a bunch of extra problems. Flat price, clean work, gone in an hour.","Tom H.","South Austin"],["I compared their price card to two quotes. Clearflow was cheaper and actually showed up on time.","Elena V.","Cedar Park"]];
-$('#revs').innerHTML=revs.map(([q,n,c])=>`<blockquote class="rv rev"><div class="stars">★★★★★</div><p>“${q}”</p><div class="who"><span class="av">${n[0]}</span><div><b>${n}</b><span>${c} · Google review</span></div></div></blockquote>`).join('');
-const faq=[["Is the price really fixed?","Yes. The price on this page is what you pay for that job. If the plumber finds a different problem, they quote it before touching anything and you can say no."],["Do you charge to come out?","No trip fee anywhere in Austin city limits. Outside the city it's $39, waived if you book a repair."],["Are you licensed?","Every plumber holds a Texas State Board of Plumbing Examiners license and carries ID you can check at the door."],["What does the warranty cover?","Parts and labor on every repair for one year. Water heaters carry the manufacturer warranty plus our 2-year labor warranty."],["Can I pay later?","Card, cash or financing on jobs over $1,000. Payment is due only when you're happy with the work."]];
-$('#fq').innerHTML=faq.map(([q,a],i)=>`<details ${i?'':'open'}><summary>${q}</summary><p>${a}</p></details>`).join('');
-/* ETA demo */
-let m=18;const tick=()=>{if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;m=m>4?m-1:18;$('#eta').textContent=m+' min';$('#trk').style.right=(m/18*45)+'%'};setInterval(tick,2500);
-const io='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{rootMargin:'0px 0px -8% 0px'}):null;
-document.querySelectorAll('.rev').forEach(el=>io?io.observe(el):el.classList.add('in'));
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const U=(id,w=1200)=>`https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&q=72`,money=n=>'$'+n.toLocaleString('en-US');
+const jobs=[["Unclog kitchen or bath drain","Camera check included if needed",189,"Drains"],["Main sewer line clearing","From an accessible cleanout",349,"Drains"],["Toilet repair","Flapper, fill valve or wax ring",165,"Fixtures"],["Toilet replacement","Standard toilet, haul-away included",495,"Fixtures"],["Faucet or shower valve","Yours or ours",225,"Fixtures"],["Garbage disposal install","1/2 HP unit included",385,"Fixtures"],["Tank water heater replacement","40 to 50 gallon, gas or electric",1650,"Hot water"],["Tankless water heater install","Unit, venting and permit",3900,"Hot water"],["Water heater flush","Adds years to the tank",129,"Hot water"],["Water softener install","48k grain unit included",1450,"Hot water"],["Slab leak detection","Electronic and thermal",395,"Leaks"],["Burst pipe repair","Up to 3 feet of PEX",425,"Leaks"],["Hose bib replacement","Frost-free",210,"Leaks"],["Gas line leak test","Whole house",175,"Leaks"]];
+$('#job').innerHTML=jobs.map((j,i)=>`<option value="${i}">${j[0]}, ${money(j[2])}</option>`).join('')+'<option value="d">Something else, $79 visit</option>';
+const pickJob=i=>{$('#job').value=i};
+
+/* hero */
+const pr=[['Burst pipe','A burst pipe costs',11,'We come right away','1676210134190-3f2c0d5cf58d'],['Clogged drain','A clogged drain costs',0,'About an hour','1609210884848-2d530cfb2a07'],['Dripping shower','A dripping shower costs',4,'About an hour','1558211583-ecfebb03748b'],['No hot water','A new water heater costs',6,'Same day','1620653713380-7a34b773fef8']];
+$('#pick').innerHTML=pr.map((p,i)=>`<button type="button" aria-pressed="${!i}">${p[0]}</button>`).join('');
+$('#pics').insertAdjacentHTML('afterbegin',pr.map((p,i)=>`<img src="${U(p[4],1300)}" alt="${p[0]}" class="${i?'':'on'}" ${i?'loading="lazy"':'fetchpriority="high"'}>`).join(''));
+let z=1;
+function setHero(i){const p=pr[i],j=jobs[p[2]],t=j[2].toLocaleString('en-US'),el=$('#price');
+ $('#pb').textContent=p[1];$('#psr').textContent=money(j[2]);el.classList.toggle('long',t.length>3);
+ if(el.dataset.n!==String(t.length)){el.dataset.n=t.length;el.innerHTML='<span class="cur">$</span>'+[...t].map(c=>c===','?'<span>,</span>':`<span class="dg"><i>${[0,1,2,3,4,5,6,7,8,9].map(n=>`<span>${n}</span>`).join('')}</i></span>`).join('');el.offsetWidth}
+ const ds=[...t].filter(c=>c!==',');el.querySelectorAll('.dg i').forEach((d,k)=>{d.style.transitionDelay=k*70+'ms';d.style.transform=`translateY(${-ds[k]*.8}em)`});
+ $('#tg').textContent=j[0];$('#tg2').textContent=j[1];$('#tg3').textContent=p[3];$('#heroBook').dataset.j=p[2];
+ $$('#pick button').forEach((b,k)=>b.setAttribute('aria-pressed',k===i));
+ const im=$$('#pics img')[i];if(!im.classList.contains('on')||z>1){$$('#pics img').forEach(x=>{if(x!==im&&+x.style.zIndex<z){x.classList.remove('on')}});im.style.transition='none';im.classList.remove('on');im.offsetWidth;im.style.transition='';im.style.zIndex=++z;im.classList.add('on')}
+ $('.pics .tag').style.zIndex=z+1}
+$('#pick').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setHero([...b.parentNode.children].indexOf(b))});setHero(0);
+$('#heroBook').addEventListener('click',e=>pickJob(e.target.dataset.j));
+
+/* cutaway house: [class, path] */
+const pipes={c0:['cold','M1400 650H905'],c1:['cold','M905 650H610V410H330V385'],c2:['cold','M610 410V400H505V372'],c3:['cold','M330 410V480'],c4:['cold','M364 400V345'],c5:['cold','M905 650V585'],c6:['cold','M905 650H1010V545H990'],h1:['hotp','M840 462V428H220V262'],h2:['hotp','M349 428V480'],d1:['drain','M315 522V690'],d2:['drain','M462 372V690'],d3:['drain','M560 690H0'],d4:['drain','M262 380V690']};
+const spots=[[238,262,4,['h1','c1'],'Shower or tap drips','A worn cartridge. We bring the common ones on the truck.'],[470,350,2,['c1','c2','d2'],'Toilet keeps running','Nine times out of ten it is the flapper or the fill valve.'],[315,545,0,['d1','d3'],'Sink drains slowly','Grease and food in the trap or the wall line. Cleared, then checked.'],[326,500,5,['c3','h2'],'Disposal hums or leaks','The motor is done. A new unit goes in the same visit.'],[860,520,6,['c0','c5','h1'],'No hot water','If the tank is over ten years old, replacing beats repairing.'],[610,520,11,['c0','c1'],'Wet wall or loud hiss','A split pipe behind the drywall. We cut small and patch the pipe.'],[760,650,10,['c0','c1'],'Warm or damp floor','A leak under the slab. We find it by sound and heat, not by digging.'],[90,690,1,['d3','d1','d2','d4'],'Every drain backs up','Roots or a blockage in the main line out to the street.'],[1000,545,12,['c0','c6'],'Outdoor tap won\'t shut','The old valve froze. The new one is frost-free.']];
+$('#pipes').innerHTML=Object.entries(pipes).sort((a,b)=>(b[1][0]==='drain')-(a[1][0]==='drain')).map(([k,[c,d]])=>`<path class="pipe ${c}" data-k="${k}" d="${d}"/><path class="flow" data-k="${k}" d="${d}"/>`).join('');
+$('#spots').innerHTML=spots.map((s,i)=>`<g class="spot" tabindex="0" role="button" aria-label="${s[4]}" transform="translate(${s[0]} ${s[1]})"><circle class="rg" r="30"/><circle class="ct" r="14"/><path d="M-5.500 0h11M0-5.500v11" stroke="#0b2145" stroke-width="3" stroke-linecap="round"/></g>`).join('');
+function spot(i){const s=spots[i];$$('.spot').forEach((g,k)=>g.classList.toggle('on',k===i));$$('#pipes path').forEach(p=>p.classList.toggle('on',s[3].includes(p.dataset.k)));$('#bn').textContent=s[4];$('#bp').textContent=money(jobs[s[2]][2]);$('#bd').textContent=s[5];$('#bb').dataset.j=s[2]}
+$$('.spot').forEach((g,i)=>{g.addEventListener('click',()=>spot(i));g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();spot(i)}})});spot(5);
+$('#bb').addEventListener('click',e=>pickJob(e.target.dataset.j));
+
+/* price list */
+const render=()=>{const q=$('#q').value.trim().toLowerCase(),f=jobs.map((j,i)=>[...j,i]).filter(j=>(j[0]+j[1]+j[3]).toLowerCase().includes(q));
+ $('#menu').innerHTML=['Drains','Fixtures','Hot water','Leaks'].map(c=>{const r=f.filter(j=>j[3]===c);return r.length?`<section><h3>${c}</h3>${r.map(j=>`<a href="#book" data-j="${j[4]}"><span>${j[0]}<small>${j[1]}</small></span><b>${money(j[2])}</b></a>`).join('')}</section>`:''}).join('')||'<p class="none">Not on the list. Book a $79 visit and we will price it on the spot.</p>'};
+$('#q').addEventListener('input',render);render();$('#menu').addEventListener('click',e=>{const a=e.target.closest('a');if(a)pickJob(a.dataset.j)});
+
+/* week */
+const win=['8 to 10','10 to 12','12 to 2','2 to 4','4 to 6'],now=new Date(),dl=[...Array(6)].map((_,i)=>{const d=new Date(now);d.setDate(d.getDate()+i);return d});let sel=null;
+$('#week').innerHTML=dl.map((d,i)=>`<div class="dh">${i?d.toLocaleDateString('en-US',{weekday:'short'}):'Today'}<b>${d.getDate()}</b></div>`).join('')+win.map((w,s)=>dl.map((d,i)=>{const off=(i===0&&now.getHours()>=8+s*2)||(i*7+s*3)%5===1;return `<button type="button" data-d="${i}" data-s="${s}" aria-pressed="false" aria-label="${d.toDateString()}, ${w}${off?', full':''}" ${off?'disabled':''}>${off?'Full':w}</button>`}).join('')).join('');
+$('#week').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;sel=b;$$('#week button').forEach(x=>x.setAttribute('aria-pressed',x===b));$('#when').textContent=dl[b.dataset.d].toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'})+', between '+win[b.dataset.s].replace(' to ',' and ')});
+$('#f').addEventListener('submit',e=>{e.preventDefault();const ok=$('#ok');ok.style.display='block';ok.textContent=sel?"Booked. On a live site you get a text right now and the job lands in the owner's calendar.":'Please pick a time in the calendar first.'});
+
+/* tracker */
+const rt=$('#route'),len=rt.getTotalLength(),dn=$('#done');dn.style.strokeDasharray=len;
+const place=p=>{const a=rt.getPointAtLength(len*p);$('#van').setAttribute('transform',`translate(${a.x} ${a.y})`);dn.style.strokeDashoffset=len*(1-p);$('#eta').textContent=Math.max(1,Math.round(18*(1-p)));$('#smst').textContent=p<.75?"Hi, it's Mike from Clearflow. I've got your new flapper on the truck. See you soon.":"Turning onto your street now. Blue van, I'll ring the bell."};
+place(.35);if(!calm){let on=false,t0=0;const T=16000;const loop=t=>{if(!on)return;t0=t0||t;place(Math.min(.97,((t-t0)%(T+2500))/T));requestAnimationFrame(loop)};new IntersectionObserver(e=>{const v=e[0].isIntersecting;if(v&&!on){on=true;t0=0;requestAnimationFrame(loop)}else if(!v)on=false}).observe($('.map'))}
+
+$('#fq').innerHTML=[["Is the price really fixed?","Yes. The price on this page is what you pay for that job. If the plumber finds a different problem, they quote it first and you can say no."],["Do you charge to come out?","Not inside Austin city limits. Outside the city it's $39, waived when you book a repair."],["Are you licensed?","Every plumber holds a Texas State Board of Plumbing Examiners license and carries ID."],["What does the warranty cover?","Parts and labor on every repair for a year. Water heaters get two years of labor on top of the maker's warranty."],["Can I pay later?","Yes, on jobs over $1,000. Otherwise you pay by card or cash once you're happy with the work."]].map(([q,a],i)=>`<details ${i?'':'open'}><summary>${q}</summary><p>${a}</p></details>`).join('');
 }
 </script>
 <!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "64e9f5e755fa4c7a997185b209ddeb99"}'></script><!-- End Cloudflare Web Analytics -->

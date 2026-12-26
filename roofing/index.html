@@ -9,351 +9,406 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preconnect" href="https://images.unsplash.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&display=swap" rel="stylesheet">
 <style>
-/* Ridgeline Roofing (fictional) — concept site by Tradeside Studio.
-   Charcoal #15191c, limestone #f6f3ee, copper #c8612b. Archivo (expanded for display). */
-:root{--ink:#15191c;--ink2:#22292e;--paper:#f6f3ee;--card:#fff;--line:#e4ddd2;--mute:#5f676b;--cu:#c8612b;--cu2:#a94d1d;--cuL:#f3dfd2;--ok:#2f7a4f;--r:14px}
+/* Ridgeline Roofing (fictional), concept site by Tradeside Studio.
+   Slate #14191d, limestone #f4f0e8, copper #c8562a, Denver sky #d9fffe (the exact sky of the hero photo).
+   Archivo, expanded for display. Square corners everywhere: it is a roofing company. */
+:root{--ink:#14191d;--ink2:#20282e;--paper:#f4f0e8;--line:#d8d0c1;--mute:#5b6469;--cu:#c8562a;--cu2:#a84319;--cuL:#ffb48e;--sky:#d9fffe}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 Archivo,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
-h1,h2,h3{font-stretch:118%;font-weight:850;line-height:1.02;margin:0 0 .45em;letter-spacing:-.01em;text-wrap:balance}
-h1{font-size:clamp(40px,6.2vw,80px)}h2{font-size:clamp(30px,4vw,52px)}h3{font-size:20px;font-stretch:110%;font-weight:800}
-p{margin:0 0 1em}a{color:inherit}img{max-width:100%;display:block}
-.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,18px)}
-.band{padding:clamp(64px,9vw,128px) 0}
-.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--cu);margin-bottom:14px}
-.eyebrow:before{content:"";width:22px;height:2px;background:currentColor}
-.lead{font-size:clamp(17px,1.5vw,20px);color:var(--mute);max-width:36em}
-.btn{display:inline-flex;white-space:nowrap;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;border-radius:999px;background:var(--cu);color:#fff;font-weight:750;text-decoration:none;border:0;font-size:16px;cursor:pointer;font-family:inherit;transition:transform .2s,background .2s,box-shadow .2s;box-shadow:0 10px 24px -10px #c8612b99}
-.btn:hover{background:var(--cu2);transform:translateY(-1px)}
-.btn.light{background:#ffffff14;color:#fff;box-shadow:inset 0 0 0 1.5px #ffffff55;backdrop-filter:blur(6px)}
-.btn.light:hover{background:#ffffff26}
-.btn.dark{background:var(--ink);box-shadow:none}.btn.dark:hover{background:#000}
-:focus-visible{outline:3px solid #f4a36f;outline-offset:3px}
+html{scroll-behavior:smooth;font-size:clamp(16px,.5vw + 9px,22px);scroll-padding-top:5rem}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.55 Archivo,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-stretch:125%;font-weight:800;margin:0;letter-spacing:-.035em;line-height:.96;text-wrap:balance}
+h2{font-size:clamp(2.1rem,4.6vw,4.4rem)}
+h3{font-size:1.25rem;letter-spacing:-.015em;line-height:1.15}
+p{margin:0}a{color:inherit}img{display:block;max-width:100%}ul,ol{list-style:none;margin:0;padding:0}
+button,input,select{font:inherit;color:inherit}
+.wrap{width:min(100% - 2.5rem,84rem);margin-inline:auto}
+.lead{font-size:1.15rem;line-height:1.5;color:var(--mute);max-width:34em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.7rem;min-height:3.5rem;padding:0 1.6rem;background:var(--cu);color:#fff;font-weight:700;text-decoration:none;border:0;cursor:pointer;white-space:nowrap;transition:background .2s}
+.btn:hover{background:var(--cu2)}
+.btn.ink{background:var(--ink)}.btn.ink:hover{background:#000}
+.tlink{font-weight:700;text-underline-offset:.3em;text-decoration-thickness:2px;text-decoration-color:var(--cu)}
+:focus-visible{outline:3px solid var(--cu);outline-offset:3px}
 
-/* top bar + nav */
-.top{background:var(--ink);color:#e9e5df;font-size:14px}
-.top .wrap{display:flex;justify-content:space-between;gap:16px;padding-block:9px;flex-wrap:wrap}
-.top b{color:#fff}.top .g{display:flex;align-items:center;gap:8px}
-.stars{color:#f5b301;letter-spacing:1px}
-nav{position:sticky;top:0;z-index:20;background:#f6f3eeee;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;align-items:center;gap:28px;padding-block:14px}
-.logo{display:flex;white-space:nowrap;align-items:center;gap:10px;font-stretch:120%;font-weight:900;font-size:20px;text-decoration:none;letter-spacing:-.01em}
-.logo small{display:block;font-size:10px;font-weight:700;letter-spacing:.24em;color:var(--mute);font-stretch:100%;margin-top:-2px}
-nav .links{display:flex;gap:26px;margin-left:auto;font-weight:600;font-size:15px}
-nav .links a{text-decoration:none;color:#3a4246}nav .links a:hover{color:var(--cu)}
-nav .call{font-weight:800;text-decoration:none;white-space:nowrap}
-nav .btn{min-height:44px;padding:0 20px;font-size:15px}
+/* nav */
+nav{position:sticky;top:0;z-index:30;background:var(--sky);transition:background .3s,box-shadow .3s}
+nav.off{background:var(--paper);box-shadow:0 1px 0 var(--line)}
+nav .wrap{display:flex;align-items:center;gap:2rem;height:4.5rem;width:min(100% - 2.5rem,110rem)}
+.logo{display:flex;align-items:center;gap:.6rem;font-stretch:125%;font-weight:850;font-size:1.2rem;letter-spacing:-.03em;text-decoration:none}
+.links{display:flex;gap:1.8rem;margin-left:auto;font-weight:600;font-size:.95rem}
+.links a{text-decoration:none}.links a:hover{text-decoration:underline;text-underline-offset:.35em;text-decoration-thickness:2px}
+.phone{font-weight:800;text-decoration:none;white-space:nowrap;font-stretch:110%}
+nav .btn{min-height:2.75rem;padding:0 1.15rem;font-size:.95rem}
 
-/* hero */
-.hero{position:relative;color:#fff;background:#2b2f31 url("https://images.unsplash.com/photo-1635424709845-3a85ad5e1f5e?auto=format&fit=crop&w=2000&q=75") center 30%/cover;min-height:min(86vh,820px);display:flex;align-items:flex-end;overflow:hidden}
-.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0f1214f2 0%,#0f1214c4 38%,#0f121433 75%),linear-gradient(0deg,#0f1214cc 0%,transparent 40%)}
-.hero .wrap{position:relative;width:100%;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:40px;align-items:end;padding-block:clamp(72px,10vw,120px) clamp(40px,5vw,64px)}
-.hero h1 em{font-style:normal;color:#f4a36f}
-.hero .lead{color:#dfe3e5}
-.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
-.proof{display:flex;flex-wrap:wrap;gap:22px 34px;margin-top:40px;padding-top:26px;border-top:1px solid #ffffff2a;font-size:14px;color:#cfd5d8}
-.proof b{display:block;font-size:26px;color:#fff;font-stretch:115%;font-weight:850;line-height:1.1}
-.slot{background:#ffffffee;color:var(--ink);border-radius:18px;padding:20px;box-shadow:0 30px 60px -20px #000a;max-width:340px;justify-self:end}
-.slot .t{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
-.slot .when{font-size:22px;font-weight:850;font-stretch:112%;margin:4px 0 12px}
-.slot .who{display:flex;gap:12px;align-items:center;padding:12px;background:var(--paper);border-radius:12px;font-size:14px;line-height:1.35}
-.slot .who img{width:44px;height:44px;border-radius:50%;object-fit:cover;background:#ccc}
-.live{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;color:var(--ok)}
-.live:before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor;box-shadow:0 0 0 4px #2f7a4f2a}
-
-/* trust strip */
-.strip{background:#fff;border-bottom:1px solid var(--line)}
-.strip .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px 32px;padding-block:22px;font-weight:700;color:#454d51;font-size:15px}
-.strip span{display:flex;align-items:center;gap:10px}
-.strip svg{flex:none}
+/* hero: the headline stands behind the crew. The photo's flat sky is keyed out by #key. */
+.hero{position:relative;background:var(--sky);height:max(calc(100svh - 4.5rem),50vw);overflow:hidden}
+.hero h1{position:absolute;left:0;right:0;top:1.4vw;text-align:center;font-size:8.35vw;font-weight:850;letter-spacing:-.06em;line-height:.84;white-space:nowrap}
+.hero .crew{position:absolute;left:0;top:2.9vw;width:100%;height:auto;max-width:none;aspect-ratio:3/2;filter:url(#key)}
+.hero .say{position:absolute;right:max(1.25rem,calc(50vw - 55rem));top:12.5vw;width:27vw;max-width:34rem}
+.hero .say p{font-size:clamp(1.05rem,1.35vw,1.6rem);line-height:1.38;font-weight:500}
+.hero .say div{display:flex;flex-wrap:wrap;gap:.7rem 1.4rem;align-items:center;margin-top:1.4rem}
+.hero:after{content:"";position:absolute;inset:auto 0 0;height:34%;background:linear-gradient(0deg,#0b0f12 8%,#0b0f1200);pointer-events:none}
+.facts{position:absolute;z-index:2;left:0;right:0;bottom:0;color:#fff}
+.facts .wrap{width:min(100% - 2.5rem,110rem);display:flex;justify-content:space-between;align-items:end;gap:2rem;padding-bottom:1.8rem}
+.facts ul{display:flex;gap:clamp(1.5rem,4vw,5rem)}
+.facts b{display:block;font-size:clamp(1.6rem,2.7vw,3rem);font-stretch:125%;font-weight:800;letter-spacing:-.04em;line-height:1.05}
+.facts li{font-size:.92rem;color:#d5dde0}
+.next-slot{display:flex;gap:1rem;align-items:center;background:#fff;color:var(--ink);padding:.7rem .7rem .7rem 1.1rem;text-decoration:none;font-size:.92rem;line-height:1.3}
+.next-slot b{display:block;font-size:1.1rem;font-stretch:112%;letter-spacing:-.02em}
+.next-slot i{font-style:normal;background:var(--cu);color:#fff;font-weight:700;padding:.75rem 1rem}
+.next-slot:hover i{background:var(--cu2)}
 
 /* estimator */
-.est .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,6vw,88px);align-items:center}
-.checks{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:12px}
-.checks li{display:flex;gap:12px;align-items:flex-start}
-.checks li:before{content:"";flex:none;width:22px;height:22px;margin-top:2px;border-radius:50%;background:var(--cuL) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22'%3E%3Cpath d='M6 11.5l3.2 3L16 8' fill='none' stroke='%23c8612b' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
-.calc{background:var(--ink);color:#fff;border-radius:24px;padding:clamp(24px,3.4vw,40px);box-shadow:0 40px 80px -30px #15191c88;position:relative;overflow:hidden}
-.calc:after{content:"";position:absolute;right:-80px;top:-80px;width:240px;height:240px;border-radius:50%;background:radial-gradient(#c8612b55,transparent 70%)}
-.calc label,.calc .lbl{display:block;font-weight:650;margin:0 0 10px;color:#cfd5d8;font-size:14px}
-.row{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
-.row strong{font-size:18px}
-input[type=range]{width:100%;accent-color:var(--cu);height:28px;margin:0 0 22px}
-.seg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,120px),1fr));gap:8px;margin-bottom:22px}
-.seg.two{grid-template-columns:repeat(2,minmax(0,1fr))}
-.seg button{min-height:48px;border-radius:12px;border:1.5px solid #ffffff22;background:#ffffff08;color:#fff;font:600 14px Archivo;cursor:pointer;padding:6px 10px;line-height:1.2}
-.seg button small{display:block;color:#9aa3a7;font-weight:500;font-size:12px}
-.seg button[aria-pressed=true]{border-color:var(--cu);background:#c8612b26}
-.out{border-top:1px dashed #ffffff30;padding-top:22px;margin-top:4px;position:relative;z-index:1}
-.out .price{font-size:clamp(30px,3.6vw,48px);font-weight:900;font-stretch:115%;line-height:1;letter-spacing:-.02em;color:#fff;font-variant-numeric:tabular-nums}
-.out .mo{color:#f4a36f;font-weight:700;margin-top:8px}
-.small{font-size:13px;color:#9aa3a7}
+.est{background:var(--ink);color:#fff}
+.est .top{display:grid;grid-template-columns:1.2fr .8fr;gap:2rem 4rem;align-items:end;padding:clamp(4rem,8vw,8rem) 0 3rem}
+.est .lead{color:#b4bfc4}
+.lab{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);width:min(100%,110rem);margin:0 auto}
+.stage{position:relative;background:linear-gradient(#a8e6ee,#d9fffe 62%,#c9d6a4 62%,#a9bd80);min-height:34rem;overflow:hidden}
+.stage svg{position:absolute;inset:0;width:100%;height:100%}
+.stage .cap{position:absolute;left:1.5rem;bottom:1.3rem;color:var(--ink);font-weight:600;font-size:.95rem;line-height:1.35}
+.stage .cap b{font-stretch:120%;font-size:1.5rem;letter-spacing:-.03em;display:block}
+.tile{animation:lay .34s cubic-bezier(.2,.8,.3,1) backwards}
+@keyframes lay{from{opacity:0;transform:translateY(-14px)}}
+.ctl{background:var(--ink2);padding:clamp(1.5rem,3vw,3.2rem);display:flex;flex-direction:column;gap:1.7rem}
+.ctl .l{display:flex;justify-content:space-between;align-items:baseline;font-weight:600;color:#c6d0d4;margin-bottom:.7rem}
+.ctl .l output{color:#fff;font-size:1.25rem;font-weight:750;font-stretch:112%}
+input[type=range].r{appearance:none;width:100%;height:2rem;background:none;margin:0;cursor:pointer}
+.r::-webkit-slider-runnable-track{height:4px;background:linear-gradient(90deg,var(--cu) var(--f,30%),#ffffff2e var(--f,30%))}
+.r::-moz-range-track{height:4px;background:linear-gradient(90deg,var(--cu) var(--f,30%),#ffffff2e var(--f,30%))}
+.r::-webkit-slider-thumb{appearance:none;width:1.5rem;height:1.5rem;margin-top:calc(2px - .75rem);background:#fff;border:.35rem solid var(--cu);border-radius:0;transform:rotate(45deg) scale(.85)}
+.r::-moz-range-thumb{width:.9rem;height:.9rem;background:#fff;border:.35rem solid var(--cu);border-radius:0;transform:rotate(45deg)}
+.seg{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#ffffff2b;border:1px solid #ffffff2b}
+.seg.m{grid-template-columns:1fr 1fr}
+.seg button{background:var(--ink2);border:0;min-height:3.1rem;padding:.5rem .9rem;cursor:pointer;font-weight:650;text-align:left;display:flex;align-items:center;gap:.7rem;line-height:1.2;color:#dfe6e9}
+.seg button:hover{background:#2b353c}
+.seg button[aria-pressed=true]{background:#fff;color:var(--ink)}
+.seg small{display:block;font-weight:500;font-size:.8rem;opacity:.7}
+.sw{flex:none;width:1.7rem;height:1.7rem}
+.total{margin-top:auto;border-top:1px solid #ffffff2b;padding-top:1.5rem}
+.total .p{font-size:clamp(1.7rem,2.75vw,3.2rem);font-weight:800;font-stretch:125%;letter-spacing:-.05em;line-height:1;font-variant-numeric:tabular-nums;white-space:nowrap}
+.total p{color:#b4bfc4;margin:.6rem 0 1.3rem}.total .btn{width:100%}
 
-/* services */
-.head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:40px}
-.head .lead{margin:0}
-.svc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
-.sv{background:var(--card);border-radius:var(--r);overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
-.sv:hover{transform:translateY(-4px);box-shadow:0 24px 48px -24px #15191c55}
-.sv .ph{aspect-ratio:4/3;background:#d9d2c6 center/cover}
-.sv .b{padding:20px 20px 22px;display:flex;flex-direction:column;flex:1}
-.sv p{color:var(--mute);font-size:15px}
-.sv .from{margin-top:auto;font-weight:800;color:var(--cu2);font-size:15px}
+/* one day */
+.day{--p:0;height:520vh;position:relative}
+.day .pin{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);background:var(--bg,#f6b98f)}
+.day .txt{padding:6.5rem 3rem 3rem max(1.25rem,calc(50vw - 55rem));display:flex;flex-direction:column}
+.day h2{font-size:clamp(1.6rem,2.5vw,2.6rem);max-width:11em}
+.clock{font-size:clamp(4.2rem,11.5vw,13rem);font-weight:800;font-stretch:125%;letter-spacing:-.075em;line-height:.82;font-variant-numeric:tabular-nums;margin-top:auto;white-space:nowrap}
+.clock small{font-size:.2em;letter-spacing:-.02em;margin-left:.35em}
+.acts{position:relative;min-height:9.5rem;margin-top:2rem}
+.acts li{position:absolute;inset:0;opacity:0;transition:opacity .35s;max-width:30em}
+.acts li.on{opacity:1}
+.acts h3{font-size:1.6rem;margin-bottom:.5rem}.acts p{font-size:1.1rem}
+.sun{height:1px;background:#14191d55;position:relative;margin-top:auto}
+.sun:after{content:"";position:absolute;left:calc(var(--p)*100%);top:-.45rem;width:.9rem;height:.9rem;background:var(--ink);transform:translateX(-50%) rotate(45deg)}
+.shots{position:relative;overflow:hidden}
+.shots img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;clip-path:inset(100% 0 0 0);transition:clip-path .8s cubic-bezier(.7,0,.2,1)}
+.shots img.on{clip-path:inset(0)}
 
 /* before / after */
-.ba-wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,5vw,72px);align-items:center}
-.ba{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:4/3;background:#cfc7bb;user-select:none;box-shadow:0 30px 60px -30px #15191c88}
-.ba .im{position:absolute;inset:0;background:center/cover}
-.ba .after{clip-path:inset(0 0 0 var(--x,50%))}
-.ba .tag{position:absolute;top:16px;padding:6px 12px;border-radius:999px;background:#15191ccc;color:#fff;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
-.ba .tag.l{left:16px}.ba .tag.r{right:16px;background:var(--cu)}
-.ba .bar{position:absolute;top:0;bottom:0;left:var(--x,50%);width:3px;background:#fff;transform:translateX(-50%);pointer-events:none}
-.ba .bar:after{content:"⟷";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:48px;height:48px;border-radius:50%;background:#fff;color:var(--ink);display:grid;place-items:center;font-weight:900;box-shadow:0 8px 20px #0005}
-.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
-.job{display:grid;grid-template-columns:repeat(3,auto);gap:10px 28px;margin-top:26px;font-size:14px;color:var(--mute)}
-.job b{display:block;color:var(--ink);font-size:18px}
+.ba{position:relative;height:min(88vh,56vw);min-height:30rem;overflow:hidden;user-select:none;background:#8d867b}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ba .new{clip-path:inset(0 0 0 var(--x,42%))}
+.ba .bar{position:absolute;inset:0 auto 0 var(--x,42%);width:4px;margin-left:-2px;background:#fff;pointer-events:none}
+.ba .bar:after{content:"";position:absolute;top:50%;left:50%;width:3.6rem;height:3.6rem;transform:translate(-50%,-50%) rotate(45deg);background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cg transform='rotate(-45 20 20)' fill='none' stroke='%2314191d' stroke-width='3'%3E%3Cpath d='M15 12l-8 8 8 8M25 12l8 8-8 8'/%3E%3C/g%3E%3C/svg%3E") center/66%}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0;touch-action:pan-y}
+.ba:focus-within .bar{outline:3px solid var(--cu)}
+.jobcard{position:relative;z-index:2;background:var(--paper);display:grid;grid-template-columns:1.15fr 1fr;gap:2rem 5rem;margin-top:-7rem;padding:3rem 3rem 0 0;width:min(100% - 2.5rem,72rem);margin-right:auto;margin-left:0;padding-left:max(1.25rem,calc(50vw - 42rem));pointer-events:none}
+.jobcard dl{margin:0;display:grid;gap:0;align-content:end}
+.jobcard dl div{display:flex;justify-content:space-between;gap:1rem;padding:.75rem 0;border-top:1px solid var(--line)}
+.jobcard dt{color:var(--mute)}.jobcard dd{margin:0;font-weight:750;font-stretch:112%}
 
-/* process */
-.dark{background:var(--ink);color:#fff}
-.dark .lead{color:#b9c1c4}
-.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:48px;counter-reset:s}
-.st{background:var(--ink2);border-radius:var(--r);padding:26px;border:1px solid #ffffff12;position:relative}
-.st:before{counter-increment:s;content:"0" counter(s);display:block;font-size:44px;font-weight:900;font-stretch:120%;color:var(--cu);line-height:1;margin-bottom:18px}
-.st p{color:#b9c1c4;font-size:15px;margin:0}
-.st .tm{display:inline-block;margin-top:14px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#f4a36f}
+/* insurance letter */
+.claim{padding:clamp(5rem,10vw,10rem) 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:3rem clamp(3rem,8vw,9rem);align-items:center}
+.claim ol{margin-top:2.4rem;counter-reset:c}
+.claim ol li{counter-increment:c;display:grid;grid-template-columns:2.6rem 1fr;padding:1.1rem 0;border-top:1px solid var(--line);color:var(--mute)}
+.claim ol li:before{content:counter(c);font-weight:800;font-stretch:125%;color:var(--cu);font-size:1.25rem;line-height:1.3}
+.claim ol b{display:block;color:var(--ink);font-size:1.1rem}
+.sheet{background:#fff;padding:clamp(1.5rem,3vw,3rem);box-shadow:0 2.5rem 5rem -2.5rem #14191d66;transform:rotate(1.6deg);position:relative}
+.sheet header{display:flex;justify-content:space-between;align-items:center;padding-bottom:1.4rem;border-bottom:3px solid var(--ink);font-size:.92rem;color:var(--mute)}
+.sheet dl{margin:0}.sheet dl div{display:flex;justify-content:space-between;gap:1rem;padding:.85rem 0;border-bottom:1px solid #e9e4da}
+.sheet dd{margin:0;font-weight:650;font-variant-numeric:tabular-nums}
+.sheet .you{align-items:end;padding-top:1.5rem;border:0!important}
+.sheet .you dt{font-weight:700;font-size:1.15rem}
+.sheet .you dd{font-size:clamp(2.6rem,5vw,4.6rem);font-weight:800;font-stretch:125%;letter-spacing:-.06em;line-height:.85;color:var(--cu)}
+.stamp{position:absolute;right:2rem;top:44%;border:3px solid #2c7a52;color:#2c7a52;font-weight:850;font-stretch:125%;padding:.35rem .8rem;transform:rotate(-9deg);font-size:1.15rem;background:#fffd}
+
+/* services */
+.svc{background:var(--sky);padding:clamp(4.5rem,8vw,8rem) 0}
+.svc .g{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(2rem,6vw,7rem);align-items:stretch;margin-top:3.5rem}
+.svc li a{display:grid;grid-template-columns:1fr auto;gap:.2rem 2rem;align-items:baseline;padding:1.5rem 0;border-top:2px solid var(--ink);text-decoration:none}
+.svc li b{font-size:clamp(1.5rem,3vw,3rem);font-stretch:125%;font-weight:800;letter-spacing:-.045em;line-height:1.05;transition:color .2s}
+.svc li a:hover b,.svc li.on b{color:var(--cu)}
+.svc li em{font-style:normal;font-weight:750;font-stretch:112%;white-space:nowrap}
+.svc li span{color:#3c4a50;max-width:34em}
+.svc .pic{position:relative;min-height:24rem;overflow:hidden;background:#b9e3e4}
+.svc .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .4s}
+.svc .pic img.on{opacity:1}
 
 /* reviews */
-.rv-top{display:flex;gap:28px;align-items:center;flex-wrap:wrap;margin-bottom:36px}
-.score{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px 22px}
-.score b{font-size:44px;font-weight:900;font-stretch:115%;line-height:1}
-.score .stars{font-size:18px}
-.rvs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
-.rv{margin:0;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:24px;display:flex;flex-direction:column}
-.rv p{font-size:16px;margin:12px 0 18px}
-.rv .who{margin-top:auto;display:flex;align-items:center;gap:12px;font-size:14px}
-.av{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:800;flex:none}
-.rv .who span{color:var(--mute);display:block;font-size:13px}
-.gl{margin-left:auto;font-size:12px;color:var(--mute)}
+.rev{padding:clamp(5rem,9vw,9rem) 0;display:grid;grid-template-columns:minmax(0,17rem) minmax(0,1fr);gap:3rem clamp(3rem,7vw,8rem)}
+.rev .n{font-size:7.5rem;font-weight:800;font-stretch:125%;letter-spacing:-.08em;line-height:.8}
+.dist{margin:1.6rem 0 0;display:grid;gap:.4rem;font-size:.9rem;color:var(--mute)}
+.dist li{display:grid;grid-template-columns:3.6rem 1fr 2rem;gap:.7rem;align-items:center}
+.dist i{height:.45rem;background:linear-gradient(90deg,var(--cu) var(--w),var(--line) var(--w))}
+.rev blockquote{margin:0;font-size:clamp(1.6rem,3.3vw,3.3rem);line-height:1.12;font-weight:650;font-stretch:112%;letter-spacing:-.03em;min-height:4.6em}
+.who{display:flex;justify-content:space-between;gap:2rem;align-items:end;margin-top:2.5rem;border-top:2px solid var(--ink);padding-top:1.2rem}
+.who span{color:var(--mute);display:block}
+.pg{display:flex;gap:1px}
+.pg button{width:3.5rem;height:3.5rem;background:var(--ink);color:#fff;border:0;cursor:pointer;display:grid;place-items:center}.pg button:hover{background:var(--cu)}
 
-/* finance */
-.fin{background:var(--cu);color:#fff;border-radius:28px;padding:clamp(28px,5vw,56px);display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:32px;align-items:center;position:relative;overflow:hidden}
-.fin:after{content:"";position:absolute;right:-60px;bottom:-120px;width:360px;height:360px;border-radius:50%;border:60px solid #ffffff14}
-.fin h2{margin-bottom:.3em}.fin p{color:#fde6d8;margin:0}
-.fin .big{font-size:clamp(44px,6vw,72px);font-weight:900;font-stretch:120%;line-height:1;position:relative;z-index:1}
-.fin .big small{font-size:18px;font-weight:600;font-stretch:100%}
-
-/* area + faq */
-.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,80px);align-items:start}
-.towns{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 0;padding:0;list-style:none}
-.towns li{padding:8px 14px;background:#fff;border:1px solid var(--line);border-radius:999px;font-size:14px;font-weight:600}
-details{border-bottom:1px solid var(--line);padding:18px 0}
-summary{cursor:pointer;font-weight:750;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+/* faq + area */
+.info{background:#fff}
+.info .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4rem clamp(3rem,8vw,9rem);padding:clamp(4.5rem,8vw,8rem) 0}
+.towns{margin-top:2rem;font-size:clamp(1.3rem,2vw,2rem);font-weight:750;font-stretch:118%;letter-spacing:-.03em;line-height:1.35}
+.towns span{white-space:nowrap}.towns span:not(:last-child):after{content:" / ";color:var(--cu);font-weight:500}
+details{border-top:1px solid var(--line)}details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:1rem;font-weight:700;font-size:1.12rem;padding:1.2rem 0}
 summary::-webkit-details-marker{display:none}
-summary:after{content:"+";font-size:24px;line-height:1;color:var(--cu);transition:transform .2s}
-details[open] summary:after{transform:rotate(45deg)}
-details p{color:var(--mute);margin:12px 0 0}
+summary:after{content:"";flex:none;width:.7rem;height:.7rem;border:solid var(--cu);border-width:0 3px 3px 0;transform:rotate(45deg);margin-top:.25rem;transition:transform .2s}
+details[open] summary:after{transform:rotate(-135deg);margin-top:.6rem}
+details p{color:var(--mute);padding:0 2rem 1.4rem 0}
 
-/* quote */
-.quote{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,64px);align-items:start}
-.next{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:18px}
-.next li{display:grid;grid-template-columns:36px 1fr;gap:14px}
-.next i{font-style:normal;width:36px;height:36px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-weight:800;font-size:14px}
-.next b{display:block}.next span{color:var(--mute);font-size:15px}
-form{background:#fff;border:1px solid var(--line);border-radius:22px;padding:clamp(22px,3vw,36px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;box-shadow:0 30px 60px -40px #15191c66}
-form .full{grid-column:1/-1}
-form label{font-weight:650;font-size:14px;display:block;margin-bottom:6px}
-form input,form select{width:100%;min-height:52px;font:16px Archivo;padding:10px 14px;border:1.5px solid var(--line);border-radius:12px;background:#fbfaf8;color:var(--ink)}
-form input:focus,form select:focus{border-color:var(--cu);outline:none;background:#fff}
-.ok{display:none;background:#e8f3ec;border:1px solid #a9d3b7;padding:16px;border-radius:12px;color:#1f5236}
-.note{font-size:13px;color:var(--mute);text-align:center}
+/* booking */
+.book{position:relative;background:#0a1c22;color:#fff;overflow:hidden}
+.book>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.85}
+.book .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.95fr);gap:3rem clamp(2rem,6vw,7rem);padding:clamp(5rem,10vw,10rem) 0;align-items:center}
+.book h2{font-size:clamp(2.6rem,6.2vw,6.4rem);letter-spacing:-.055em}
+.book .lead{color:#e2eef0;margin-top:1.6rem}
+form{background:var(--paper);color:var(--ink);padding:clamp(1.4rem,2.6vw,2.6rem);display:grid;grid-template-columns:1fr 1fr;gap:1.1rem}
+form .full{grid-column:1/-1}form label,form legend{display:block;font-weight:650;font-size:.92rem;margin-bottom:.4rem;padding:0}
+fieldset{border:0;margin:0;padding:0}
+form input:not([type=radio]),form select{width:100%;min-height:3.2rem;border:0;border-bottom:2px solid var(--ink);background:#fff;padding:.5rem .9rem;border-radius:0}
+.dates{display:grid;grid-template-columns:repeat(5,1fr);gap:.35rem}
+.dates label{margin:0;cursor:pointer}.dates input{position:absolute;opacity:0}
+.dates span{display:block;text-align:center;background:#fff;padding:.6rem .2rem;font-size:.82rem;line-height:1.25}
+.dates b{display:block;font-size:1.35rem;font-stretch:118%;font-weight:800}
+.dates input:checked+span{background:var(--ink);color:#fff}.dates input:focus-visible+span{outline:3px solid var(--cu)}
+.note{font-size:.86rem;color:var(--mute)}
+.ok{display:none;background:#dff0e4;color:#1c4a30;padding:1rem}
 
-footer{background:var(--ink);color:#9aa3a7;font-size:14px;padding:56px 0 96px}
-footer .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px}
-footer b{color:#fff;display:block;margin-bottom:8px}
-footer .demo{grid-column:1/-1;border-top:1px solid #ffffff1a;padding-top:22px;font-size:13px}
-
+footer{background:var(--ink);color:#a4b0b5;padding:4rem 0 3rem;font-size:.95rem}
+footer .wrap{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:2rem}
+footer b{color:#fff;display:block;margin-bottom:.4rem}footer .logo{color:#fff;margin-bottom:1rem}
+.demo{grid-column:1/-1;border-top:1px solid #ffffff22;padding-top:1.4rem;font-size:.85rem}
 .mbar{display:none}
-.rev{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
-.rev.in{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){.rev{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
 
-@media(max-width:1120px){nav .links{display:none}}
-@media(max-width:1000px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.rvs{grid-template-columns:minmax(0,1fr)}nav .links{display:none}}
-@media(max-width:860px){.hero .wrap,.est .wrap,.ba-wrap,.two,.quote,.fin{grid-template-columns:minmax(0,1fr)}.slot{justify-self:start}.hero{min-height:0}.hero:before{background:linear-gradient(0deg,#0f1214f5 10%,#0f1214a6 70%,#0f121466)}footer .wrap{grid-template-columns:1fr}}
-@media(max-width:600px){.svc,.steps{grid-template-columns:minmax(0,1fr)}form{grid-template-columns:minmax(0,1fr)}.top .hide{display:none}nav .btn{display:none}.job{grid-template-columns:repeat(2,auto)}
- .mbar{display:grid;grid-template-columns:1fr 1.4fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#15191cf2;backdrop-filter:blur(10px)}
- .mbar a{min-height:50px;font-size:15px;padding:0 12px}}
+@media(max-width:1080px){.links{display:none}.phone{margin-left:auto}}
+@media(max-width:860px){
+ .lab,.est .top,.claim,.svc .g,.rev,.info .wrap,.book .wrap,.jobcard{grid-template-columns:minmax(0,1fr)}
+ .hero{height:auto;padding:1.2rem 1.25rem 0;display:flex;flex-direction:column}
+ .hero h1{position:static;text-align:left;font-size:18.5vw;white-space:normal;letter-spacing:-.07em;line-height:.8}
+ .hero .say{position:relative;z-index:2;right:auto;top:auto;width:auto;margin-top:1.5rem}
+ .hero .crew{position:relative;top:auto;left:auto;width:150vw;margin:.4rem 0 0 -22vw}
+ .hero:after{display:none}
+ .facts{position:relative;margin:-10rem -1.25rem 0;padding-top:5rem;background:linear-gradient(0deg,#0b0f12 60%,#0b0f1200)}.facts b{font-size:1.4rem;white-space:nowrap}.facts .wrap{flex-direction:column;align-items:stretch;gap:1.2rem;padding-bottom:1.25rem}.facts ul{justify-content:space-between;gap:1rem}.facts li{font-size:.8rem;line-height:1.3}
+ .next-slot{justify-content:space-between}
+ .stage{min-height:22rem}.total .p{font-size:7vw}
+ .day{height:420vh}.day .pin{grid-template-columns:minmax(0,1fr);grid-template-rows:42% 58%}.day .shots{order:-1}
+ .day .txt{padding:1.4rem 1.25rem 5.6rem}.day h2{font-size:1.25rem}.clock{font-size:21vw}.acts{margin-top:1.1rem;min-height:8.5rem}.acts h3{font-size:1.2rem;margin-bottom:.3rem}.acts p{font-size:1rem;line-height:1.4}
+ .ba{height:120vw;min-height:0}.jobcard{margin-top:0;padding:2.5rem 0 0 1.25rem}
+ .sheet{transform:none}.svc .pic{min-height:16rem;order:-1}.svc li em{grid-row:2;grid-column:1}.svc li a{grid-template-columns:1fr}.svc li em{grid-row:auto}
+ .rev blockquote{min-height:8em}
+ nav .btn{display:none}footer .wrap{grid-template-columns:1fr}footer{padding-bottom:7rem}
+ .mbar{display:grid;grid-template-columns:1fr 1.5fr;position:fixed;inset:auto 0 0;z-index:40;background:var(--ink);padding-bottom:env(safe-area-inset-bottom)}
+ .mbar a{min-height:3.7rem;padding:0 .8rem}
+}
+@media(max-width:480px){form{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
-<div class="top"><div class="wrap">
-  <span class="g"><span class="stars" aria-hidden="true">★★★★★</span><b>4.9</b> from 312 Google reviews</span>
-  <span class="hide">Hail season: free storm inspections this week across the Denver metro</span>
-</div></div>
-<nav><div class="wrap">
-  <a class="logo" href="#top" aria-label="Ridgeline Roofing home"><svg width="38" height="38" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#15191c"/><path d="M8 25 20 13l12 12" fill="none" stroke="#c8612b" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M13 25v5h14v-5" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"/></svg><span>Ridgeline<small>ROOFING · DENVER</small></span></a>
-  <div class="links"><a href="#estimate">Price my roof</a><a href="#services">Services</a><a href="#work">Our work</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a></div>
-  <a class="call" href="tel:+13035550148">(303) 555-0148</a>
-  <a class="btn" href="#quote">Free inspection</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="key" color-interpolation-filters="sRGB"><feColorMatrix values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  -3 -4 -4 10.2 0"/></filter></svg>
+<nav id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Ridgeline Roofing home"><svg width="34" height="24" viewBox="0 0 34 24" aria-hidden="true"><path d="M0 24 17 4l17 20h-9L17 14.500 9 24z" fill="#c8562a"/><path d="M0 12 10 0h9L4 18z" fill="currentColor"/></svg>Ridgeline</a>
+  <div class="links"><a href="#estimate">Price my roof</a><a href="#day">How a day goes</a><a href="#work">Recent job</a><a href="#services">Services</a><a href="#reviews">Reviews</a></div>
+  <a class="phone" href="tel:+13035550148">(303) 555-0148</a>
+  <a class="btn ink" href="#quote">Free inspection</a>
 </div></nav>
 
-<header class="hero" id="top"><div class="wrap">
-  <div>
-    <span class="eyebrow" style="color:#f4a36f">Denver's one-day roofers</span>
-    <h1>A new roof in <em>one day.</em> Priced before we climb.</h1>
-    <p class="lead">Hail damage, leaks or a roof that's simply done. We inspect for free, handle your insurance claim and give you one fixed, written price.</p>
-    <div class="cta"><a class="btn" href="#quote">Book a free inspection</a><a class="btn light" href="#estimate">Price my roof in 60 sec</a></div>
-    <div class="proof"><div><b>2,400+</b>Denver roofs since 2009</div><div><b>1 day</b>typical replacement</div><div><b>10-year</b>workmanship warranty</div></div>
-  </div>
-  <aside class="slot rev" aria-label="Next available inspection">
-    <div class="t">Next free inspection</div>
-    <div class="when" id="nextSlot">Tomorrow · 9:00 am</div>
-    <div class="who"><img src="https://images.unsplash.com/photo-1635424824849-1b09bdcc55b1?auto=format&fit=crop&w=120&h=120&q=70" alt=""><div><b>Marcus R.</b><br><span style="color:var(--mute)">Lead inspector · 14 yrs</span></div></div>
-    <div style="display:flex;justify-content:space-between;align-items:center;margin-top:12px"><span class="live">3 slots left this week</span><a href="#quote" style="font-weight:800;color:var(--cu2);text-decoration:none">Book →</a></div>
-  </aside>
-</div></header>
+<header class="hero" id="top">
+  <h1>New roof by dinner.</h1>
+  <div class="say"><p>Our crew starts at 7 in the morning and sweeps up by 5. One fixed price, agreed before anyone climbs a ladder.</p>
+    <div><a class="btn" href="#estimate">Price my roof</a><a class="tlink" href="#quote">Book a free inspection</a></div></div>
+  <img class="crew" crossorigin="anonymous" src="https://images.unsplash.com/photo-1635424709845-3a85ad5e1f5e?auto=format&fit=crop&w=2400&h=1600&q=75" alt="Two Ridgeline roofers in harnesses measuring a new shingle roof" fetchpriority="high">
+  <div class="facts"><div class="wrap">
+    <ul><li><b>2,400+</b>Denver roofs since 2009</li><li><b>4.9 / 5</b>from 312 Google reviews</li><li><b>10 years</b>workmanship warranty</li></ul>
+    <a class="next-slot" href="#quote"><span>Next free inspection<b id="nextSlot">Tomorrow, 9:00 am</b></span><i>Take it</i></a>
+  </div></div>
+</header>
 
-<div class="strip"><div class="wrap">
-  <span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#c8612b" stroke-width="2"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5L16 9.5"/></svg>Licensed &amp; insured in Colorado</span>
-  <span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#c8612b" stroke-width="2"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>Insurance claim specialists</span>
-  <span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#c8612b" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Same-week inspections</span>
-  <span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#c8612b" stroke-width="2"><path d="M4 12h16M12 4v16"/><circle cx="12" cy="12" r="9"/></svg>Class 4 impact shingles</span>
-</div></div>
-
-<section class="band est" id="estimate"><div class="wrap">
-  <div class="rev">
-    <span class="eyebrow">Instant estimate</span>
-    <h2>What will my roof cost? Find out in 60 seconds.</h2>
-    <p class="lead">Pick your home's size, stories and material. You'll see the same range our estimators start from. No email, no phone number.</p>
-    <ul class="checks"><li>Tear-off, underlayment, flashing and cleanup included</li><li>Final price confirmed after a free on-site measurement</li><li>Hail claim? Most Denver homeowners pay only their deductible</li></ul>
-  </div>
-  <div class="calc rev" role="group" aria-label="Roof price estimator">
-    <div class="row"><label for="sq">Home floor area</label><strong id="sqv">1,800 sq ft</strong></div>
-    <input type="range" id="sq" min="800" max="4500" step="50" value="1800">
-    <span class="lbl">Stories</span>
-    <div class="seg" id="st"><button type="button" data-v="1" aria-pressed="true">1 story</button><button type="button" data-v="2" aria-pressed="false">2 stories</button><button type="button" data-v="3" aria-pressed="false">3 stories</button></div>
-    <span class="lbl">Material</span>
-    <div class="seg two" id="mat"><button type="button" data-v="5.2" aria-pressed="true">Architectural<small>asphalt shingle</small></button><button type="button" data-v="7.4" aria-pressed="false">Class 4<small>impact-resistant</small></button><button type="button" data-v="11.5" aria-pressed="false">Standing seam<small>metal</small></button><button type="button" data-v="9.8" aria-pressed="false">Synthetic<small>slate</small></button></div>
-    <div class="out" aria-live="polite">
-      <div class="small">Estimated installed price</div>
-      <div class="price" id="price">$12,400 – $15,100</div>
-      <div class="mo" id="mo">or about $139/mo with financing</div>
-      <a class="btn" href="#quote" style="margin-top:20px;width:100%">Lock this in with a free inspection</a>
+<section class="est" id="estimate">
+  <div class="wrap top"><h2>Build your roof. See the price.</h2><p class="lead">Set your home's size and pick a material. This is the same range our estimators start from. No email, no phone number.</p></div>
+  <div class="lab">
+    <div class="stage"><svg id="house" viewBox="0 0 900 620" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Drawing of a house with the roof you selected"></svg><p class="cap"><b id="roofA">2,460 sq ft of roof</b><span id="roofB">Architectural shingles, one-story home</span></p></div>
+    <div class="ctl" role="group" aria-label="Roof price estimator">
+      <div><div class="l"><label for="sq">Home floor area</label><output id="sqv">1,800 sq ft</output></div><input class="r" type="range" id="sq" min="800" max="4500" step="50" value="1800"></div>
+      <div><div class="l"><span>Stories</span></div><div class="seg" id="st"><button type="button" data-v="1" aria-pressed="true">One</button><button type="button" data-v="2" aria-pressed="false">Two</button><button type="button" data-v="3" aria-pressed="false">Three</button></div></div>
+      <div><div class="l"><span>Material</span></div><div class="seg m" id="mat"></div></div>
+      <div class="total" aria-live="polite"><div class="p" id="price">$12,200 to $14,700</div><p id="mo"></p><a class="btn" href="#quote">Lock it in with a free inspection</a></div>
     </div>
   </div>
+</section>
+
+<section class="day" id="day"><div class="pin">
+  <div class="txt"><h2>One Tuesday on your roof</h2>
+    <div class="clock" id="clock">7:00<small>am</small></div>
+    <ol class="acts" id="acts"></ol>
+    <div class="sun" aria-hidden="true"></div></div>
+  <div class="shots" id="shots"></div>
 </div></section>
 
-<section class="band" id="services" style="padding-top:0"><div class="wrap">
-  <div class="head rev"><div><span class="eyebrow">What we do</span><h2>Residential roofing.<br>That's all we do.</h2></div><p class="lead">One crew, one trade, one day on your roof. We don't do decks, siding or windows, so we're very good at roofs.</p></div>
-  <div class="svc" id="svc"></div>
-</div></section>
-
-<section class="band" id="work" style="background:#fff"><div class="wrap ba-wrap">
-  <div class="rev">
-    <span class="eyebrow">Recent job</span>
-    <h2>Hail-beaten to brand new. Same day.</h2>
-    <p class="lead">A 1978 ranch in Arvada after the June storm. We met the adjuster, got the full roof approved and replaced it in 9 hours. Drag the handle to compare.</p>
-    <div class="job"><div><b>9 hrs</b>tear-off to cleanup</div><div><b>$1,000</b>owner paid (deductible)</div><div><b>Class 4</b>impact shingles</div></div>
+<section id="work">
+  <div class="ba" id="ba">
+    <img src="https://images.unsplash.com/photo-1658798105979-b6f06529fbd0?auto=format&fit=crop&w=2200&q=72" alt="Old roof with lifted, broken shakes" loading="lazy">
+    <img class="new" src="https://images.unsplash.com/photo-1710139323182-69622cad5c3b?auto=format&fit=crop&w=2200&q=72" alt="The same style of home with a new architectural shingle roof" loading="lazy">
+    <div class="bar"></div><input type="range" min="0" max="100" value="42" aria-label="Compare the roof before and after">
   </div>
-  <div class="ba rev" id="ba">
-    <div class="im" style="background-image:url('https://images.unsplash.com/photo-1767281076251-de2ab49a1294?auto=format&fit=crop&w=1400&q=70')"></div>
-    <div class="im after" style="background-image:url('https://images.unsplash.com/photo-1710139323182-69622cad5c3b?auto=format&fit=crop&w=1400&q=70')"></div>
-    <span class="tag l">Before</span><span class="tag r">After</span>
-    <div class="bar"></div>
-    <input type="range" min="0" max="100" value="50" aria-label="Compare before and after">
-  </div>
+  <div class="jobcard"><div><h2>Hail took it in June. It was new by Friday.</h2></div>
+    <dl><div><dt>Home</dt><dd>1978 ranch, Arvada</dd></div><div><dt>Time on the roof</dt><dd>9 hours</dd></div><div><dt>New shingles</dt><dd>Class 4 impact</dd></div><div><dt>Owner paid</dt><dd>$1,000 deductible</dd></div></dl></div>
+</section>
+
+<section class="wrap claim" id="insurance">
+  <div><h2>Hail damage? You probably only owe the deductible.</h2>
+    <ol><li><div><b>We photograph every hit</b>30 or more photos and a written report, the same day.</div></li><li><div><b>We meet your adjuster on the roof</b>So nothing gets missed and nothing gets argued later.</div></li><li><div><b>They pay for the roof</b>You see every number on one sheet, like this one.</div></li></ol></div>
+  <div class="sheet"><header><span class="logo" style="color:var(--ink)">Ridgeline</span><span>Sample claim, 2,460 sq ft</span></header>
+    <span class="stamp">Approved</span>
+    <dl><div><dt>Tear-off and disposal</dt><dd>$3,180</dd></div><div><dt>Class 4 shingles, installed</dt><dd>$13,940</dd></div><div><dt>Gutters and flashing</dt><dd>$1,860</dd></div><div><dt>Total job</dt><dd>$18,980</dd></div><div><dt>Insurance pays</dt><dd>$17,980</dd></div><div class="you"><dt>You pay</dt><dd>$1,000</dd></div></dl></div>
+</section>
+
+<section class="svc" id="services"><div class="wrap">
+  <h2>Roofs. That's the whole list.</h2>
+  <div class="g"><ul id="svc"></ul><div class="pic" id="pic"></div></div>
 </div></section>
 
-<section class="band dark" id="process"><div class="wrap">
-  <div class="head rev" style="margin:0"><div><span class="eyebrow">How it works</span><h2>From first call to finished roof</h2></div><p class="lead">No pressure, no surprises. You see everything in writing before a single shingle comes off.</p></div>
-  <div class="steps" id="steps"></div>
+<section class="wrap rev" id="reviews">
+  <div><div class="n">4.9</div><p style="margin-top:1.2rem;font-weight:650">312 reviews on Google</p><ul class="dist"><li>5 stars<i style="--w:94%"></i>294</li><li>4 stars<i style="--w:4%"></i>13</li><li>3 stars<i style="--w:1%"></i>3</li><li>2 stars<i style="--w:.5%"></i>1</li><li>1 star<i style="--w:.5%"></i>1</li></ul></div>
+  <div><blockquote id="q" aria-live="polite"></blockquote><div class="who"><div><b id="qn"></b><span id="qc"></span></div><div class="pg"><button type="button" aria-label="Previous review"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.500"><path d="M13 3l-7 7 7 7"/></svg></button><button type="button" aria-label="Next review"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.500"><path d="M7 3l7 7-7 7"/></svg></button></div></div></div>
+</section>
+
+<section class="info"><div class="wrap">
+  <div><h2>If you can see the Front Range, we'll be there this week.</h2><p class="towns" id="towns"></p></div>
+  <div id="faq"></div>
 </div></section>
 
-<section class="band" id="reviews"><div class="wrap">
-  <div class="rv-top rev">
-    <div style="flex:1 1 380px"><span class="eyebrow">Reviews</span><h2 style="margin:0">Neighbors say it better than we do</h2></div>
-    <div class="score"><b>4.9</b><div><div class="stars" aria-label="4.9 out of 5 stars">★★★★★</div><span style="font-size:14px;color:var(--mute)">312 reviews on Google</span></div></div>
-  </div>
-  <div class="rvs" id="revs"></div>
-</div></section>
-
-<section style="padding-bottom:clamp(64px,9vw,128px)"><div class="wrap">
-  <div class="fin rev">
-    <div><h2>Roof now. Pay over time.</h2><p>0% for 12 months or low monthly payments on approved credit. Apply in 2 minutes with no impact on your score.</p><a class="btn dark" href="#quote" style="margin-top:22px">Check my options</a></div>
-    <div class="big">$129<small> /mo</small><div style="font-size:15px;font-weight:600;font-stretch:100%;color:#fde6d8;margin-top:8px">typical 1-story roof</div></div>
-  </div>
-</div></section>
-
-<section class="band" id="faq" style="background:#fff"><div class="wrap two">
-  <div class="rev">
-    <span class="eyebrow">Service area</span>
-    <h2>Serving the whole Denver metro</h2>
-    <p class="lead">Crews based in Lakewood. Same-week inspections in every town below.</p>
-    <ul class="towns" id="towns"></ul>
-  </div>
-  <div class="rev"><span class="eyebrow">FAQ</span><div id="fq"></div></div>
-</div></section>
-
-<section class="band" id="quote"><div class="wrap quote">
-  <div class="rev">
-    <span class="eyebrow">Free inspection</span>
-    <h2>Book your free roof inspection</h2>
-    <p class="lead">Takes 30 seconds. Or call <a href="tel:+13035550148" style="font-weight:800;color:var(--ink)">(303) 555-0148</a>.</p>
-    <ol class="next"><li><i>1</i><div><b>We call within 2 hours</b><span>to pick a time that suits you.</span></div></li><li><i>2</i><div><b>45-minute inspection</b><span>30+ photos and a written report the same day.</span></div></li><li><i>3</i><div><b>One fixed price</b><span>itemized, valid for 30 days. No pressure.</span></div></li></ol>
-  </div>
-  <form id="f" class="rev">
+<section class="book" id="quote"><img src="https://images.unsplash.com/photo-1634853982486-c06f0e17940f?auto=format&fit=crop&w=2200&q=70" alt="" loading="lazy">
+  <div class="wrap"><div><h2>Find out before the next storm does.</h2><p class="lead">A free 45-minute inspection, 30 photos and one written price. Rather talk? <a href="tel:+13035550148" style="font-weight:750;white-space:nowrap">(303) 555-0148</a></p></div>
+  <form id="f">
+    <fieldset class="full"><legend>Pick a morning</legend><div class="dates" id="dates"></div></fieldset>
     <div><label for="n">Name</label><input id="n" required autocomplete="name"></div>
     <div><label for="p">Phone</label><input id="p" type="tel" required autocomplete="tel"></div>
     <div class="full"><label for="a">Street address</label><input id="a" required autocomplete="street-address"></div>
-    <div><label for="w">What's going on?</label><select id="w"><option>Hail or storm damage</option><option>Leak</option><option>Full replacement</option><option>Not sure, inspect it</option></select></div>
-    <div><label for="ic">Insurance claim?</label><select id="ic"><option>Not yet</option><option>Yes, already filed</option><option>No</option></select></div>
-    <div class="full"><button class="btn" type="submit" style="width:100%">Request my free inspection</button></div>
-    <div class="full note">No spam. No sales calls. Just your inspection.</div>
+    <div class="full"><label for="w">What's going on?</label><select id="w"><option>Hail or storm damage</option><option>Leak</option><option>Full replacement</option><option>Not sure, please look</option></select></div>
+    <button class="btn full" type="submit">Book my free inspection</button>
+    <p class="full note">We text to confirm. No sales calls.</p>
     <div class="full ok" id="ok" role="status"></div>
-  </form>
-</div></section>
+  </form></div>
+</section>
 
 <footer><div class="wrap">
-  <div><b>Ridgeline Roofing</b>Residential roofing for the Denver metro since 2009.<br>Lakewood, CO · <a href="tel:+13035550148">(303) 555-0148</a></div>
-  <div><b>Hours</b>Mon–Sat 7am–6pm<br>Storm line 24/7</div>
-  <div><b>Services</b>Replacement · Hail repair<br>Leaks · Gutters &amp; flashing</div>
-  <div class="demo">Concept website by Tradeside Studio. Ridgeline Roofing is a fictional business; reviews, numbers and people are sample content. Photos: Unsplash.</div>
+  <div><span class="logo">Ridgeline</span>Residential roofing for the Denver metro since 2009.<br>Lakewood, CO. <a href="tel:+13035550148">(303) 555-0148</a></div>
+  <div><b>Hours</b>Monday to Saturday, 7am to 6pm<br>Storm line open 24/7</div>
+  <div><b>Licensed and insured</b>State of Colorado<br>Class 4 certified installer</div>
+  <div class="demo">Concept website by <a href="/">Tradeside Studio</a>. Ridgeline Roofing is a fictional business; reviews, numbers and people are sample content. Photos: Unsplash.</div>
 </div></footer>
-
-<div class="mbar"><a class="btn light" href="tel:+13035550148">Call now</a><a class="btn" href="#quote">Free inspection</a></div>
+<div class="mbar"><a class="btn ink" href="tel:+13035550148">Call</a><a class="btn" href="#quote">Free inspection</a></div>
 
 <script>
 {
-const $=s=>document.querySelector(s),U=(id,w=900)=>`https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&q=70`;
-const svc=[
- ["Roof replacement","Tear-off to final magnetic sweep in a single day for most homes.","From $9,800","1635424824849-1b09bdcc55b1"],
- ["Storm & hail repair","Free inspection, photo report, and we meet your adjuster on site.","Usually just your deductible","1643225523483-e2c434191bba"],
- ["Leak repair","Found, fixed and guaranteed for 2 years. Usually same week.","From $450","1633759593085-1eaeb724fc88"],
- ["Gutters & flashing","Seamless gutters, drip edge and chimney flashing done right.","From $1,200","1566071634551-224a639a1c7d"]];
-$('#svc').innerHTML=svc.map(([t,d,p,img])=>`<article class="sv rev"><div class="ph" style="background-image:url('${U(img,700)}')" role="img" aria-label="${t}"></div><div class="b"><h3>${t}</h3><p>${d}</p><div class="from">${p}</div></div></article>`).join('');
-const steps=[["Free inspection","We walk the roof, take 30+ photos and send a written report the same day.","Day 1"],["Fixed written price","One number, itemized. It doesn't change once you sign.","Day 1–2"],["Insurance handled","We document storm damage and meet your adjuster so nothing is missed.","Week 1–2"],["Done in a day","Most roofs replaced in one day, then a magnetic nail sweep and full cleanup.","Install day"]];
-$('#steps').innerHTML=steps.map(([t,d,tm])=>`<div class="st rev"><h3>${t}</h3><p>${d}</p><span class="tm">${tm}</span></div>`).join('');
-$('#towns').innerHTML=["Denver","Lakewood","Aurora","Arvada","Littleton","Westminster","Englewood","Golden","Centennial","Wheat Ridge","Highlands Ranch","Broomfield"].map(t=>`<li>${t}</li>`).join('');
-const revs=[["The inspector found hail damage I'd never have seen and handled everything with my insurance. New roof in one day, and I paid only my deductible.","Karen M.","Arvada","#3d6b8c"],["Price on the quote was the price on the invoice. The crew left the yard cleaner than they found it. Rare these days.","David T.","Littleton","#c8612b"],["Called at 8am about a leak, Marcus was on the roof by 2pm. Fixed in an hour, fair price, no upsell.","Priya S.","Lakewood","#2f7a4f"]];
-$('#revs').innerHTML=revs.map(([q,n,c,col])=>`<blockquote class="rv rev"><div class="stars" aria-label="5 stars">★★★★★</div><p>“${q}”</p><div class="who"><span class="av" style="background:${col}">${n[0]}</span><div><b>${n}</b><span>${c} · Google review</span></div></div></blockquote>`).join('');
-const faq=[["Do you really replace a roof in one day?","Most single-family homes, yes. We bring a full crew of 8 to 10 and start at 7am. Larger or steep roofs can take two days; we tell you upfront."],["Will my insurance cover it?","If hail or wind damaged the roof, usually yes. We document everything with photos and meet your adjuster. Most owners pay only their deductible."],["What if it rains on install day?","We watch the forecast and only open the roof when it's dry. If weather moves in, we tarp it fully before anyone leaves."],["What warranty do I get?","10 years on our workmanship plus the shingle maker's warranty, up to lifetime on Class 4 lines."],["Do I need to be home?","Only for the walk-through at the start and end. We'll text you photos during the day."]];
-$('#fq').innerHTML=faq.map(([q,a],i)=>`<details ${i?'':'open'}><summary>${q}</summary><p>${a}</p></details>`).join('');
-/* estimator */
-const sq=$('#sq');let mat=5.2,st=1;
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const U=(id,w=1400)=>`https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&q=72`;
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const cl=(v,a,b)=>Math.min(b,Math.max(a,v));
+
+/* ---- the house: a small isometric drawing that follows the estimator ---- */
+const MATS={
+ arch:{n:'Architectural',s:'asphalt shingle',full:'Architectural shingles',k:5.2,c:['#4a4f55','#565b61','#3f444a','#60656b'],rows:15,cols:30},
+ class4:{n:'Class 4',s:'impact resistant',full:'Class 4 impact shingles',k:7.4,c:['#6b4a3a','#7a5644','#5c3e30','#84604d'],rows:13,cols:24},
+ metal:{n:'Standing seam',s:'metal',full:'Standing seam metal',k:11.5,c:['#3f6470','#456d7a'],rows:1,cols:20},
+ slate:{n:'Synthetic',s:'slate',full:'Synthetic slate',k:9.8,c:['#5d6b78','#6c7a86','#4f5c69','#7b8791'],rows:9,cols:26}};
+$('#mat').innerHTML=Object.entries(MATS).map(([k,m],i)=>`<button type="button" data-v="${k}" aria-pressed="${!i}"><svg class="sw" viewBox="0 0 24 24" aria-hidden="true">${k==='metal'?[0,1,2,3].map(j=>`<path fill="${m.c[j%2]}" d="M${j*6} 0h5.300v24h-5.300z"/>`).join(''):[0,1,2,3].flatMap(r=>[-1,0,1,2].map(j=>`<path fill="${m.c[(r*2+j+4)%4]}" d="M${j*8+(r%2)*4} ${r*6}h7.500v5.500h-7.500z"/>`)).join('')}</svg><span>${m.n}<small>${m.s}</small></span></button>`).join('');
+const rnd=i=>{const x=Math.sin(i*127.1)*43758.5;return x-Math.floor(x)};
+let area=1800,st=1,mat='arch';
+function house(anim){
+ const m=MATS[mat],foot=area/st,L=230*Math.sqrt(foot/1800)*1.08+40,W=L*.62,H=70*st,rise=W*.42,o=14;
+ const sc=Math.min(1.25,560/(L+W)*1.02,430/((L+W)*.5+H+rise));
+ const X=450-(L-W)*.866*sc/2,Y=478-(L+W)*.5*sc+8;
+ const I=(x,y,z)=>[(X+(x-y)*.866*sc).toFixed(1),(Y+((x+y)*.5-z)*sc).toFixed(1)].join();
+ const P=(pts,f,x='')=>`<polygon points="${pts.map(p=>I(...p)).join(' ')}" fill="${f}" ${x}/>`;
+ let s=`<ellipse cx="450" cy="${Y+(L+W)*.5*sc-30}" rx="${(L+W)*.62*sc}" ry="${(L+W)*.27*sc}" fill="#8fa566" opacity=".55"/>`;
+ const tree=(x,y,r)=>{const[a,b]=I(x,y,0).split(',').map(Number);return `<path d="M${a-3*sc} ${b}h${6*sc}v${-r*1.2*sc}h${-6*sc}z" fill="#5a4636"/><path d="M${a} ${b-r*3.7*sc}l${r*sc} ${r*2.9*sc}h${-2*r*sc}z" fill="#4c6b45"/><path d="M${a} ${b-r*3.7*sc}l${r*sc} ${r*2.9*sc}h${-r*sc}z" fill="#3d5939"/>`};
+ s+=tree(-50,10,30)+tree(-42,W*.8,22);
+ /* driveway */ s+=P([[L*.62,W,0],[L*.9,W,0],[L*.9,W+95,0],[L*.62,W+95,0]],'#c9c4b8');
+ /* walls: long front (y=W), gable end (x=L) */
+ s+=P([[0,W,0],[L,W,0],[L,W,H],[0,W,H]],'#efe6d6');
+ s+=P([[L,0,0],[L,W,0],[L,W,H],[L,W/2,H+rise],[L,0,H]],'#d5c8b2');
+ for(let z=8;z<H;z+=8)s+=`<polyline points="${I(0,W,z)} ${I(L,W,z)} ${I(L,0,z)}" fill="none" stroke="#14191d" stroke-opacity=".07"/>`;
+ const win=(x,z,w=26,h=30)=>P([[x-3,W,z-3],[x+w+3,W,z-3],[x+w+3,W,z+h+3],[x-3,W,z+h+3]],'#fff')+P([[x,W,z],[x+w,W,z],[x+w,W,z+h],[x,W,z+h]],'#28414c')+P([[x,W,z],[x+w*.55,W,z],[x+w*.2,W,z+h],[x,W,z+h]],'#5f8c99');
+ const wy=(y,z,w=26,h=30)=>P([[L,y-3,z-3],[L,y+w+3,z-3],[L,y+w+3,z+h+3],[L,y-3,z+h+3]],'#f3ecdf')+P([[L,y,z],[L,y+w,z],[L,y+w,z+h],[L,y,z+h]],'#1e323b');
+ for(let f=0;f<st;f++){const z=f*70+24;const n=Math.max(2,Math.floor(L/62));for(let i=0;i<n;i++){const x=L*(i+.5)/n-13;if(f===0&&(x+13>L*.58||(x<L*.46&&x+26>L*.3)))continue;s+=win(x,z)}s+=wy(W*.2,z)+wy(W*.62,z)}
+ /* door + garage */ s+=P([[L*.36,W,0],[L*.36+20,W,0],[L*.36+20,W,46],[L*.36,W,46]],'#c8562a')+P([[L*.63,W,0],[L*.89,W,0],[L*.89,W,44],[L*.63,W,44]],'#fbf7ee');
+ for(let z=11;z<44;z+=11)s+=`<polyline points="${I(L*.63,W,z)} ${I(L*.89,W,z)}" stroke="#cfc5b2" stroke-width="1.500"/>`;
+ s+=P([[L,W/2-9,H+rise*.42],[L,W/2+9,H+rise*.42],[L,W/2+9,H+rise*.62],[L,W/2-9,H+rise*.62]],'#8b7f6b');
+ /* roof front slope */
+ const z0=H-o*rise/(W/2),R=(u,v)=>{const y=(W+o)-(W/2+o)*v;return[-o+(L+2*o)*u,y,z0+(H+rise-z0)*v+2]};
+ s+=P([[L,W+o,z0],[L+o,W+o,z0],[L+o,W/2,H+rise],[L,W/2,H+rise]],'#0002');
+ s+=P([[L+o,-o,z0+2],[L+o,W/2,H+rise+2],[L+o,W/2,H+rise-7],[L+o,-o,z0-7]],'#b9ab93')+P([[L+o,W+o,z0+2],[L+o,W/2,H+rise+2],[L+o,W/2,H+rise-7],[L+o,W+o,z0-7]],'#fbf7ee');
+ s+=P([R(0,0),R(1,0),R(1,1),R(0,1)],mat==='metal'?'#2c4851':'#2b2f33');
+ for(let r=0;r<m.rows;r++)for(let c=-1;c<m.cols;c++){const off=m.rows>1?(r%2)*.5+(rnd(r*31+c)-.5)*.2:0;const u0=cl((c+off)/m.cols,0,1),u1=cl((c+off+1)/m.cols-.0025,0,1);if(u1-u0<.004)continue;
+  const v0=r/m.rows,v1=(r+1)/m.rows-(m.rows>1?.007:0),col=m.c[m.rows>1?Math.floor(rnd(r*57+c*13)*m.c.length):(c+2)%2];
+  s+=P([R(u0,v0),R(u1,v0),R(u1,v1),R(u0,v1)],col,anim?`class="tile" style="animation-delay:${Math.round(r*46+u0*160)}ms"`:'')}
+ /* gutter + ridge cap */
+ s+=`<polyline points="${I(...R(0,0))} ${I(...R(1,0))}" stroke="#fbf7ee" stroke-width="${5*sc}"/><polyline points="${I(...R(0,1))} ${I(...R(1,1))}" stroke="#1d2226" stroke-width="${4*sc}" stroke-linecap="square"/>`;
+ /* chimney */ const cx=L*.24,cy=W*.5,cz=H+rise;s+=P([[cx,cy+14,cz-16],[cx+22,cy+14,cz-16],[cx+22,cy+14,cz+30],[cx,cy+14,cz+30]],'#a8563a')+P([[cx+22,cy-8,cz-4],[cx+22,cy+14,cz-16],[cx+22,cy+14,cz+30],[cx+22,cy-8,cz+30]],'#83402a')+P([[cx-2,cy-10,cz+30],[cx+24,cy-10,cz+30],[cx+24,cy+16,cz+30],[cx-2,cy+16,cz+30]],'#d9cfbf');
+ s+=tree(L+75,W*.35,26);
+ $('#house').innerHTML=s}
 const money=n=>'$'+(Math.round(n/100)*100).toLocaleString('en-US');
-function calc(){const area=+sq.value,roof=(area/st)*1.3+120,labor=[1,1,1.08,1.15][st],base=Math.max(roof*mat*labor,6500);
- $('#sqv').textContent=area.toLocaleString('en-US')+' sq ft';$('#price').textContent=money(base*.95)+' – '+money(base*1.15);
- $('#mo').textContent='or about $'+Math.round(base*.95*0.0112)+'/mo with financing'}
-function seg(el,set){el.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;el.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));set(+b.dataset.v);calc()})}
-seg($('#st'),v=>st=v);seg($('#mat'),v=>mat=v);sq.addEventListener('input',calc);calc();
-/* before-after */
-const ba=$('#ba');ba.querySelector('input').addEventListener('input',e=>ba.style.setProperty('--x',e.target.value+'%'));
-/* next slot */
-const d=new Date();d.setDate(d.getDate()+(d.getDay()===6?2:1));$('#nextSlot').textContent=(d.getDay()===1&&new Date().getDay()===6?'Monday':'Tomorrow')+' · 9:00 am';
-/* form */
-$('#f').addEventListener('submit',e=>{e.preventDefault();const ok=$('#ok');ok.style.display='block';ok.textContent='Thanks, '+($('#n').value.split(' ')[0]||'there')+'! On a live site this request goes straight to the owner by text and email, and we call you within 2 business hours.';e.target.querySelectorAll('input').forEach(i=>i.value='')});
-/* reveal */
-const io='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{rootMargin:'0px 0px -8% 0px'}):null;
-document.querySelectorAll('.rev').forEach((el,i)=>io?io.observe(el):el.classList.add('in'));
+function calc(anim){const roof=area/st*1.3+120,base=Math.max(roof*MATS[mat].k*[1,1,1.08,1.15][st],6500);
+ $('#sqv').textContent=area.toLocaleString('en-US')+' sq ft';$('#sq').style.setProperty('--f',(area-800)/37+'%');
+ $('#price').textContent=money(base*.95)+' to '+money(base*1.15);$('#mo').textContent='Or about $'+Math.round(base*.95*.0112)+' a month with financing. Tear-off and cleanup included.';
+ $('#roofA').textContent=(Math.round(roof/10)*10).toLocaleString('en-US')+' sq ft of roof';$('#roofB').textContent=`${MATS[mat].full}, ${['','one','two','three'][st]}-story home`;house(anim&&!calm)}
+const seg=(id,f)=>$(id).addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;$$(id+' button').forEach(x=>x.setAttribute('aria-pressed',x===b));f(b.dataset.v);calc(true)});
+seg('#st',v=>st=+v);seg('#mat',v=>mat=v);$('#sq').addEventListener('input',e=>{area=+e.target.value;calc(false)});calc(false);
+new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){calc(true);o.disconnect()}},{threshold:.4}).observe($('.stage'));
+
+/* ---- one day, driven by scroll ---- */
+const day=[
+ [7,'The truck backs in','Eight people, one foreman. Tarps go over the flower beds and the grill before anything comes off.','1643225523483-e2c434191bba'],
+ [8.5,'The old roof comes off','Every layer, down to bare wood. If a board is soft we show you a photo and swap it.','1633759593085-1eaeb724fc88'],
+ [11,'The deck is sealed','Ice barrier at the edges, new flashing at the chimney. From here on, rain is not a problem.','1635424824800-692767998d07'],
+ [13.5,'Shingles go down','Lines snapped, courses straight, six nails each. You get photos by text while you work.','1635424709870-cdc6e64f0e20'],
+ [17,'You walk around the house with us','Magnet sweep for nails, gutters rinsed, final photos. Then we leave and you make dinner.','1755114203680-d39d95efa82c']];
+$('#acts').innerHTML=day.map(d=>`<li><h3>${d[1]}</h3><p>${d[2]}</p></li>`).join('');
+$('#shots').innerHTML=day.map((d,i)=>`<img src="${U(d[3],1600)}" alt="${d[1]}" style="z-index:${i}" ${i?'loading="lazy"':''}>`).join('');
+const sky=[[246,185,143],[250,222,170],[217,255,254],[203,240,246],[240,150,96]];let cur=-1;
+const nav=$('#nav'),sec=$('#day');
+function onScroll(){nav.classList.toggle('off',scrollY>innerHeight*.7);
+ const r=sec.getBoundingClientRect(),p=cl(-r.top/(r.height-innerHeight),0,1);if(r.top>innerHeight||r.bottom<0)return;
+ const f=p*(day.length-1),i=Math.floor(Math.min(f,day.length-1.001)),k=f-i,ease=cl((k-.35)/.5,0,1);
+ const t=day[i][0]+(day[i+1][0]-day[i][0])*ease,h=Math.floor(t),mi=Math.floor((t-h)*12)*5;
+ $('#clock').innerHTML=`${(h+11)%12+1}:${String(mi).padStart(2,'0')}<small>${h<12?'am':'pm'}</small>`;
+ sec.style.setProperty('--p',p);sec.style.setProperty('--bg',`rgb(${sky[i].map((v,j)=>Math.round(v+(sky[i+1][j]-v)*ease))})`);
+ const n=Math.round(i+ease);if(n!==cur){cur=n;$$('#acts li').forEach((e,j)=>e.classList.toggle('on',j===n));$$('#shots img').forEach((e,j)=>e.classList.toggle('on',j<=n))}}
+addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onScroll);onScroll();
+$('#acts li').classList.add('on');$('#shots img').classList.add('on');
+
+$('#ba input').addEventListener('input',e=>$('#ba').style.setProperty('--x',e.target.value+'%'));
+
+const svc=[['Full replacement','Tear-off to magnet sweep in one day for most homes.','from $9,800','1635424709870-cdc6e64f0e20'],['Hail and storm repair','Photo report, and we stand next to your adjuster.','usually just your deductible','1643225523483-e2c434191bba'],['Leak repair','Found and fixed the same week. Guaranteed for two years.','from $450','1634853982486-c06f0e17940f'],['Gutters and flashing','Seamless gutters, drip edge and chimney flashing.','from $1,200','1544805200-b1f763a0d7c4']];
+$('#svc').innerHTML=svc.map((s,i)=>`<li class="${i?'':'on'}"><a href="#quote"><b>${s[0]}</b><em>${s[2]}</em><span>${s[1]}</span></a></li>`).join('');
+$('#pic').innerHTML=svc.map((s,i)=>`<img class="${i?'':'on'}" src="${U(s[3],1000)}" alt="" loading="lazy">`).join('');
+$$('#svc li').forEach((li,i)=>['pointerenter','focusin'].forEach(ev=>li.addEventListener(ev,()=>{$$('#svc li').forEach((x,j)=>x.classList.toggle('on',i===j));$$('#pic img').forEach((x,j)=>x.classList.toggle('on',i===j))})));
+
+const rv=[["He found hail damage I'd never have seen, dealt with my insurance, and I had a new roof in one day.",'Karen M.','Arvada'],["The price on the quote was the price on the invoice. They left the yard cleaner than they found it.",'David T.','Littleton'],["Called at 8 about a leak. Marcus was on the roof by 2 and it was fixed in an hour. No upsell.",'Priya S.','Lakewood']];let ri=0;
+const showR=()=>{const r=rv[ri];$('#q').textContent=r[0];$('#qn').textContent=r[1];$('#qc').textContent=r[2]+', Google review'};showR();
+$$('.pg button').forEach((b,i)=>b.addEventListener('click',()=>{ri=(ri+(i?1:rv.length-1))%rv.length;showR()}));
+
+$('#towns').innerHTML=['Denver','Lakewood','Aurora','Arvada','Littleton','Westminster','Englewood','Golden','Centennial','Wheat Ridge','Highlands Ranch','Broomfield'].map(t=>`<span>${t}</span> `).join('');
+$('#faq').innerHTML=[["Do you really replace a roof in one day?","Most single-family homes, yes. Larger or very steep roofs can take two, and we tell you that before you sign."],["Will my insurance cover it?","If hail or wind did the damage, usually. We document everything and meet your adjuster. Most owners pay only their deductible."],["What if it rains that day?","We only open a roof on a dry forecast. If weather moves in anyway, it's fully tarped before anyone leaves."],["What does the warranty cover?","Ten years on our work, plus the shingle maker's own warranty."],["Do I need to be home?","Only for the walk-around at the start and end. We text photos in between."]].map(([q,a],i)=>`<details ${i?'':'open'}><summary>${q}</summary><p>${a}</p></details>`).join('');
+
+const ds=[];for(let d=new Date();ds.length<5;){d.setDate(d.getDate()+1);if(d.getDay())ds.push(new Date(d))}
+$('#dates').innerHTML=ds.map((d,i)=>`<label><input type="radio" name="d" ${i?'':'checked'}><span>${d.toLocaleDateString('en-US',{weekday:'short'})}<b>${d.getDate()}</b>9 am</span></label>`).join('');
+$('#nextSlot').textContent=ds[0].toLocaleDateString('en-US',{weekday:'long'})+', 9:00 am';
+$('#f').addEventListener('submit',e=>{e.preventDefault();const ok=$('#ok');ok.style.display='block';ok.textContent='Thanks, '+($('#n').value.split(' ')[0]||'there')+'. On a live site this goes straight to the owner by text and email, and you get a confirmation right away.';e.target.querySelectorAll('input:not([type=radio])').forEach(i=>i.value='')});
 }
 </script>
 <!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "64e9f5e755fa4c7a997185b209ddeb99"}'></script><!-- End Cloudflare Web Analytics -->
